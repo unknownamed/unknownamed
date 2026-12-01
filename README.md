@@ -7,7 +7,7 @@
 | 대회 · 주최 | 프로젝트 | 수상 |
 | --- | --- | --- |
 | 하노이 글로벌 산학 해커톤 · 과학기술정보통신부·정보통신기획평가원 | [M&C 부품 외관 검사 도우미](https://github.com/unknownamed/vietnam-inspection-public) · [시연 영상](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4) | 최우수상 · FPT코리아상 (3등) |
-| 국립창원대 스마트물류 문제해결 경진대회 | [반입맞춤](https://github.com/unknownamed/banipmatch-public) · 부산항 신항 배차 조정 | 최우수상 · 창원특례시장상 |
+| 국립창원대 스마트물류 문제해결 경진대회 | [반입맞춤](https://github.com/unknownamed/banipmatch-public) · 부산항 신항 배차 조정 | 최우수상 · 창원특례시장상 (2등) |
 | 영원톤 · 경성대·국립창원대 멋쟁이사자처럼 | [온기](https://github.com/unknownamed/ongi) · 청소년의 고민을 작은 행동으로 잇는 웹 서비스 | 2등 |
 
 [베트남 해커톤 학교 기사](https://www.changwon.ac.kr/portal/na/ntt/selectNttInfo.do?mi=13606&nttSn=1437157) · [영원톤 행사 안내](https://luma.com/xcqt808i)
