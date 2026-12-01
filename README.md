@@ -2,9 +2,9 @@
 
 창원대학교 컴퓨터공학과 3학년 · 학번 20223149
 
-[수상 프로젝트](#수상-프로젝트) · [수업 협업](#수업-협업) · [협업 프로젝트](#협업-프로젝트) · [개인 프로젝트](#개인-프로젝트) · [기여한 PR](https://github.com/pulls?q=is%3Apr+author%3Aunknownamed)
+[수상 프로젝트](#수상-프로젝트) · [수업 팀 프로젝트](#수업-팀-프로젝트) · [협업 프로젝트](#협업-프로젝트) · [개인 학습·실습](#개인-학습실습) · [기여한 PR](https://github.com/pulls?q=is%3Apr+author%3Aunknownamed)
 
-**수업 팀 프로젝트**　[사각사각](#사각사각) · [데이터 통신](#데이터-통신) · [이미지 캡셔닝](#이미지-캡셔닝) · [오픈소스 실습](#수업-오픈소스) · [C 팀 과제](#c-팀-과제)
+**수업별 바로가기**　[사각사각](#사각사각) · [데이터 통신](#데이터-통신) · [이미지 캡셔닝](#이미지-캡셔닝) · [오픈소스 실습](#수업-오픈소스) · [C 팀 과제](#c-팀-과제)
 
 ## 수상 프로젝트
 
@@ -14,17 +14,17 @@
 
 컨테이너 반입 마감이 바뀌면 기존 배차와 조정안을 비교합니다. 담당자가 변경을 확정하면 일정이 바뀐 기사에게만 알립니다.
 
-<a href="https://github.com/unknownamed/banipmatch-public/blob/main/docs/report/figures/frontend/fig2-comparison-timeline.png"><img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/report/figures/frontend/fig2-comparison-timeline.png" width="720" alt="차량별 기존 배차와 조정안을 비교한 시간표"></a>
+<a href="https://github.com/unknownamed/banipmatch-public/releases/download/competition-2026/banipmatch-presentation-demo.mp4"><img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/usage-flow.gif" width="720" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연"></a>
 
-[배차 조정 시연](https://github.com/unknownamed/banipmatch-public/blob/main/docs/readme/usage-flow.gif) · [실험 결과](https://github.com/unknownamed/banipmatch-public/blob/main/docs/evaluation.md)
+[발표 시연 영상 · 56초](https://github.com/unknownamed/banipmatch-public/releases/download/competition-2026/banipmatch-presentation-demo.mp4) · [실험 결과](https://github.com/unknownamed/banipmatch-public/blob/main/docs/evaluation.md)
 
 ### [온기](https://github.com/unknownamed/ongi)
 
-**2026 영원톤 2등**
+**2026 영원톤 2등** · 창원대 멋쟁이사자처럼 1기
 
 청소년이 고민을 한 문장으로 적거나 주제를 고르면 공감 답변과 행동 카드를 받습니다. 어떤 행동을 해볼지, 기록으로 남길지는 사용자가 고릅니다.
 
-<a href="https://github.com/unknownamed/ongi/blob/main/docs/presentation/ongi-journey.png"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/presentation/ongi-journey.png" width="720" alt="온기 발표자료 일부. 시작 방식 선택, 마음 정리, 작은 행동 선택의 세 단계"></a>
+<a href="https://github.com/unknownamed/ongi/blob/main/docs/presentation/demo.gif"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/presentation/demo.gif" width="720" alt="온기에서 공감 답변을 읽고 행동 카드를 고르는 실제 시연"></a>
 
 [서비스 체험](https://ongi-vercel.vercel.app) · [화면 시연](https://github.com/unknownamed/ongi#화면-시연) · [대회 소개와 일정](docs/competition/yeongwonthon-event.png)
 
@@ -34,13 +34,13 @@
 
 검수자가 부품 사진에서 다시 볼 위치를 지정하고 의견을 남깁니다. 사진의 번호와 검수 의견을 한국어·영어·베트남어 보고서에서 함께 확인할 수 있습니다.
 
-<a href="https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/region-editor.png"><img src="https://raw.githubusercontent.com/unknownamed/vietnam-inspection-public/main/docs/demo/region-editor.png" width="720" alt="공개 샘플 사진에서 세 곳의 검사 영역을 조정하는 실제 화면"></a>
+<a href="https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4"><img src="https://raw.githubusercontent.com/unknownamed/vietnam-inspection-public/main/docs/demo/inspection-demo.gif" width="720" alt="한국어 시연 영상 중 검사 부위를 검토하는 장면"></a>
 
 [한국어 시연 영상](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4) · [검사 구현과 테스트](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/implementation.md)
 
 [대회 주최·행사 안내와 학교 기사](docs/competition/README.md)
 
-## 수업 협업
+## 수업 팀 프로젝트
 
 <a id="사각사각"></a>
 
@@ -70,21 +70,15 @@ Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복
 
 <a id="이미지-캡셔닝"></a>
 
-### [Image Processing Team 7](https://github.com/Pongchi/ImageProcessing_Team7) · 이미지 캡셔닝과 Attention 시각화
+### [이미지 캡셔닝](https://github.com/Pongchi/ImageProcessing_Team7)
 
-[<img src="assets/image-processing-attention-demo.gif" width="720" alt="원본 코드를 실행한 이미지 캡셔닝 시연: 강아지와 기차 사진의 캡션 생성과 단어별 Attention">](docs/image-processing-demo.md)
+사진을 넣으면 모델이 영어로 한 문장을 만듭니다. 저는 문장 후보를 고르는 Beam Search와, 단어를 생성할 때 모델이 사진의 어디를 보았는지 표시하는 기능을 구현했습니다.
 
-이미지 입력 → Beam Search 캡션 생성 → 단어별 Attention 확인. 공개 사진 64장으로 소규모 재학습하고, 학습에 사용한 사진에서 동작을 확인한 시연입니다.
+<img src="assets/image-processing-attention-demo.gif" width="720" alt="사진에 대한 영어 설명을 생성하고 단어별로 주목한 위치를 표시하는 시연">
 
-[시연 조건·실행 기록](docs/image-processing-demo.md) · [정지 이미지](assets/image-processing-attention-demo.png)
+**실험 결과** · 팀이 비교한 네 설정 가운데 EVA-02가 세 평가 지표에서 가장 높았습니다. 예를 들어 생성 문장이 사람이 쓴 설명과 얼마나 비슷한지 측정하는 CIDEr-D는 기본 ResNet-101의 **0.7508**에서 EVA-02의 **1.0616**으로 높아졌습니다. 위 시연은 공개 사진 64장으로 별도 재학습한 모델의 동작입니다.
 
-[<img src="assets/image-processing-experiment-results.png" width="720" alt="Image Processing Team 7의 실제 저장된 실험 기록: 네 가지 설정의 평가 점수와 생성 캡션">](https://github.com/Pongchi/ImageProcessing_Team7/blob/master/experiments.md)
-
-모델·학습률 설정 4종의 BLEU-4·METEOR·CIDEr-D와 생성 캡션을 정리했습니다. 기존 결과 파일을 시각화한 정적 이미지입니다.
-
-- **맡은 작업** Beam Search 추론, 평가 지표 계산, 단어별 Attention 히트맵과 샘플 통합 시각화 구현.
-
-[실험 기록](https://github.com/Pongchi/ImageProcessing_Team7/blob/master/experiments.md) · [생성 캡션](https://github.com/Pongchi/ImageProcessing_Team7/blob/master/results/generated_baseline2.csv) · [기여 커밋](https://github.com/Pongchi/ImageProcessing_Team7/commit/de733d7d759147a2af515a2968b30650c12cb87d)
+[전체 그래프 확대](assets/image-processing-experiment-results.png) · [팀 실험 기록](https://github.com/Pongchi/ImageProcessing_Team7/blob/master/experiments.md) · [시연 조건](docs/image-processing-demo.md) · [기여 커밋](https://github.com/Pongchi/ImageProcessing_Team7/commit/de733d7d759147a2af515a2968b30650c12cb87d)
 
 ### C 팀 과제
 
@@ -96,6 +90,8 @@ Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복
 
 ### [W.A.V.E](https://github.com/jeongiryang/wave-barrier-free-gyeongnam) · 경남 무장애 여행 플래너
 
+한국관광공사 관광데이터 활용 공모전 참가 · 미수상.
+
 [<img src="assets/wave-desktop-demo.gif" width="720" alt="W.A.V.E 배포 서비스의 PC 화면: 편의시설 선택, 여행지 검색, 근거 확인, 일정과 나루">](https://wave-barrier-free-gyeongnam.vercel.app/)
 
 - **목표** 필요한 편의시설을 기준으로 여행지를 찾고 일정까지 계획하는 웹 서비스.
@@ -105,6 +101,8 @@ Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복
 [내 포크](https://github.com/unknownamed/wave-barrier-free-gyeongnam) · [서비스 보기](https://wave-barrier-free-gyeongnam.vercel.app/) · [일정 화면](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/blob/main/docs/screenshots/wave-planner-itinerary-mobile.png) · [여행 도구 연결 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/742) · [시연 자료 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/752)
 
 ### [Living Visetos](https://github.com/unknownamed/living-visetos) · 개인화 패턴 키오스크
+
+창원대 멋쟁이사자처럼 1기 활동으로 2026년 8월 25일 코엑스 마곡에서 열린 **멋쟁이사자처럼 대학 14기 중앙 해커톤**에 참가했습니다. 팀 빽빽한하마 · 미수상. [행사 안내](https://coexmagok.co.kr/exhibitions/멋쟁이사자처럼-대학-14기-중앙-해커톤/)
 
 [<img src="assets/living-visetos-pattern-demo.gif" width="720" alt="Living Visetos 로컬 데모: 입력 색상 추출, 패턴 타일 생성, 3D 가방 적용">](https://github.com/unknownamed/living-visetos)
 
@@ -118,26 +116,30 @@ Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복
 
 ### [LG AX 해커톤](https://github.com/unknownamed/lg-ax-2026) · 상품기획 에이전트
 
+LG AX 해커톤 참가 · 미수상.
+
 기획안에서 일부 항목을 다시 생성할 때, 수정 횟수가 한도를 넘거나 오류가 없는 이웃 항목까지 삭제되던 문제를 고쳤습니다. 원문 근거와 비교·요약을 보존하는 변경이 팀 저장소에 병합됐습니다. [구현 PR #251](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/251)
 
 같은 대회의 하네스에는 CLI가 만든 표·이미지·HTML을 한 화면에서 보는 로컬 뷰어를 제안했습니다. 해당 PR은 병합 없이 종료됐습니다. [하네스 포크](https://github.com/unknownamed/lg-ax-harness) · [뷰어 제안 PR #7](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-harness/pull/7) · [팀 배포 패키지](https://github.com/unknownamed/lg-ax-agent)
 
-### [Boothlock Server](https://github.com/hong0527/boothlock-server) · 축제 부스 QR 주문 서버
+### [부스락 · BoothLock](https://github.com/hong0527/boothlock-server)
 
-- **목표** 짧은 기간 운영하는 축제 부스의 계정과 부스 설정을 관리하는 서버.
+국립창원대학교 **W.C.C.(Wolf Campus Crew) 창업동아리**에서 만든 축제 부스용 QR 주문 서버입니다. 손님이 테이블의 QR로 주문하면 운영자가 주문과 입금을 확인하는 흐름을 설계했습니다. [학교 창업동아리 안내](https://mobileapp.changwon.ac.kr/board/detail.do?bno=4404&cateno=null&midx=57&pageIndex=1&postno=1416806)
+
 - **맡은 작업** 계정·부스 도메인과 저장 계층을 구현. 부스 설정 API에서 관리자와 직원의 변경 권한을 구분하고 계좌 변경 이력을 같은 트랜잭션에 기록.
 - **결과** 관리자 변경은 허용하고 직원의 계좌 변경은 거부하는 권한 검증, 빈 요청 검증, 동일 값 재요청 처리를 확인.
 
 [계정·부스 도메인 PR](https://github.com/hong0527/boothlock-server/pull/1) · [부스 설정 API PR](https://github.com/hong0527/boothlock-server/pull/6)
 
-## 개인 프로젝트
+## 개인 학습·실습
 
-| 분야 | 프로젝트와 자료 |
+| 분야 | 실습 저장소 |
 | --- | --- |
-| 네트워크 | [TCP·UDP 에코 통신과 전송 속도 실험](https://github.com/unknownamed/Basic-TCP-and-UDP-Implementation) · 실제 콘솔 시연과 실험 보고서 |
-| 데이터·머신러닝 | [SQL 실습 보고서](https://github.com/unknownamed/SQL-Exercise-Report) · [해충 이미지 분류와 학습 노트](https://github.com/unknownamed/Deep-Learning-Basics) |
-| 웹 개발 | [Focus Todos](https://github.com/unknownamed/Full-stack-CRUD-App-Deployment) · [Django 블로그](https://github.com/unknownamed/Django-Girls-tutorial-follow) → [REST API](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework) → [리팩터링](https://github.com/unknownamed/Django-REST-Framework-Refactoring) |
-| 개발 기초 | [REST API 노트](https://github.com/unknownamed/Understanding-REST-API) · [Git 명령 실습](https://github.com/unknownamed/Git-practice) · [Git 참고서](https://github.com/unknownamed/Git-GitHub-Quick-Reference-Guide) · [Git 연습장](https://github.com/unknownamed/Git-GitHub-playground) · [오픈소스 실습](https://github.com/unknownamed/2025opensrcsw) |
+| 웹·API | [Django 블로그](https://github.com/unknownamed/Django-Girls-tutorial-follow) → [REST API 구현](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework) → [ViewSet 리팩터링](https://github.com/unknownamed/Django-REST-Framework-Refactoring)<br>[Focus Todos](https://github.com/unknownamed/Full-stack-CRUD-App-Deployment) · [Spring 운동 기록 API](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot) · [REST 설계 노트](https://github.com/unknownamed/Understanding-REST-API) |
+| 데이터·머신러닝 | [해충 이미지 분류](https://github.com/unknownamed/Deep-Learning-Basics) · [MariaDB 실습 보고서](https://github.com/unknownamed/SQL-Exercise-Report) |
+| 네트워크 | [TCP·UDP 에코 서버와 전송 속도 실험](https://github.com/unknownamed/Basic-TCP-and-UDP-Implementation) |
+| C 프로그래밍 | [콘솔 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C) |
+| Git·오픈소스 | [Git 연습장](https://github.com/unknownamed/Git-GitHub-playground) · [명령어별 실습](https://github.com/unknownamed/Git-practice) · [Git·GitHub 참고서](https://github.com/unknownamed/Git-GitHub-Quick-Reference-Guide) · [오픈소스 소프트웨어 실습](https://github.com/unknownamed/2025opensrcsw) |
 
 ### [C 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C) · 콘솔 게임
 
