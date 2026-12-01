@@ -1,20 +1,23 @@
-## 프로젝트 포트폴리오
+# 황대겸 | 프로젝트 포트폴리오
 
-공개 협업 프로젝트를 모았습니다. 역할과 결과는 확인 가능한 PR·커밋을 기준으로 적었습니다. [전체 저장소](https://github.com/unknownamed?tab=repositories) · [작성한 PR](https://github.com/pulls?q=is%3Apr+author%3Aunknownamed)
+AI 검사 결과를 검수자가 확인하는 화면, 배차 변경을 기사에게 전달하는 서비스, 청소년이 일상의 고민을 표현하는 웹 앱을 팀과 함께 만들었습니다.
 
-### 대회 수상 프로젝트
+[수상 프로젝트](#수상-프로젝트) · [협업 프로젝트](#협업-프로젝트) · [개인 프로젝트](#개인-프로젝트) · [전체 저장소](https://github.com/unknownamed?tab=repositories) · [작성한 PR](https://github.com/pulls?q=is%3Apr+author%3Aunknownamed)
 
-| 대회 · 주최 | 프로젝트 | 수상 |
-| --- | --- | --- |
-| 하노이 글로벌 산학 해커톤 · 과학기술정보통신부·정보통신기획평가원 | [M&C 부품 외관 검사 도우미](https://github.com/unknownamed/vietnam-inspection-public) · [시연 영상](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4) | 최우수상 · FPT코리아상 (3등) |
-| 국립창원대 스마트물류 문제해결 경진대회 | [반입맞춤](https://github.com/unknownamed/banipmatch-public) · 부산항 신항 배차 조정 | 최우수상 · 창원특례시장상 (2등) |
-| 영원톤 · 경성대·국립창원대 멋쟁이사자처럼 | [온기](https://github.com/unknownamed/ongi) · 청소년의 고민을 작은 행동으로 잇는 웹 서비스 | 2등 |
+## 수상 프로젝트
 
-[베트남 해커톤 학교 기사](https://www.changwon.ac.kr/portal/na/ntt/selectNttInfo.do?mi=13606&nttSn=1437157) · [영원톤 행사 안내](https://luma.com/xcqt808i)
+| [반입맞춤](https://github.com/unknownamed/banipmatch-public) | [온기](https://github.com/unknownamed/ongi) | [M&C 부품 외관 검사 도우미](https://github.com/unknownamed/vietnam-inspection-public) |
+| :--- | :--- | :--- |
+| [![반입맞춤의 배차 변경 비교 화면](https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/readme-2-compare.png)](https://github.com/unknownamed/banipmatch-public#readme) | [![온기에서 고민에 맞는 행동 카드를 고르는 시연](https://raw.githubusercontent.com/unknownamed/ongi/main/docs/presentation/demo.gif)](https://github.com/unknownamed/ongi#readme) | [![검사 보고서에 표시된 금속 부품의 검토 부위](https://raw.githubusercontent.com/unknownamed/vietnam-inspection-public/main/docs/demo/inspection-regions.png)](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4) |
+| 컨테이너 반입 마감이 바뀌면 영향을 받는 배차를 찾아 조정합니다. | 고민을 한 문장으로 적고 오늘 해볼 행동 하나를 고릅니다. | 사진에서 검토 부위를 지정하고 의견을 다국어 검사 보고서에 남깁니다. |
+| 스마트물류 문제해결 경진대회<br>**2등 · 최우수상 · 창원특례시장상** | 영원톤<br>**2등** | 하노이 글로벌 산학 해커톤<br>**3등 · 최우수상 · FPT코리아상** |
+| [배차 시연](https://github.com/unknownamed/banipmatch-public/blob/main/docs/readme/usage-flow.gif) | [공식 대회 소개 캡처](docs/competition/yeongwonthon-event.png) | [한국어 시연 영상](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4) |
 
-### 대표 프로젝트
+[대회 주최·행사 안내와 학교 기사 모음](docs/competition/README.md)
 
-#### [W.A.V.E](https://github.com/jeongiryang/wave-barrier-free-gyeongnam) · 경남 무장애 여행 플래너
+## 협업 프로젝트
+
+### [W.A.V.E](https://github.com/jeongiryang/wave-barrier-free-gyeongnam) · 경남 무장애 여행 플래너
 
 [![W.A.V.E 배포 서비스의 PC 화면: 편의시설 선택, 여행지 검색, 근거 확인, 일정과 나루](assets/wave-desktop-demo.gif)](https://wave-barrier-free-gyeongnam.vercel.app/)
 
@@ -26,7 +29,7 @@
 
 [서비스 보기](https://wave-barrier-free-gyeongnam.vercel.app/) · [일정 화면](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/blob/main/docs/screenshots/wave-planner-itinerary-mobile.png) · [여행 도구 연결 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/742) · [시연 자료 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/752)
 
-#### [사각사각](https://github.com/jeongiryang/SoftwareEngineering_team15_project_-Smart-Edu-Platform) · 학습 관리 플랫폼의 접근성·일정 개선
+### [사각사각](https://github.com/jeongiryang/SoftwareEngineering_team15_project_-Smart-Edu-Platform) · 학습 관리 플랫폼의 접근성·일정 개선
 
 [![사각사각 실제 배포 서비스: 접근성 설정, 고대비, 학습 일정과 칸반 상태 변경](assets/sagaksagak-desktop-demo.gif)](https://sagaksagak-smart-edu.vercel.app/)
 
@@ -40,7 +43,7 @@
 
 [서비스 보기](https://sagaksagak-smart-edu.vercel.app/) · [팀 시연 영상](https://www.youtube.com/watch?v=_CGbutTUGhk&t=380s) · [접근성·일정 개선 PR](https://github.com/jeongiryang/SoftwareEngineering_team15_project_-Smart-Edu-Platform/pull/209)
 
-#### [Living Visetos](https://github.com/woohyun212/living-visetos) · 개인화 패턴 키오스크
+### [Living Visetos](https://github.com/woohyun212/living-visetos) · 개인화 패턴 키오스크
 
 [![Living Visetos 로컬 데모: 입력 색상 추출, 패턴 타일 생성, 3D 가방 적용](assets/living-visetos-pattern-demo.gif)](https://github.com/woohyun212/living-visetos)
 
@@ -52,7 +55,7 @@
 
 [패턴 엔진 PR](https://github.com/woohyun212/living-visetos/pull/2) · [로컬 데모 실행 방법](https://github.com/woohyun212/living-visetos#실행)
 
-#### [Boothlock Server](https://github.com/hong0527/boothlock-server) · 축제 부스 QR 주문 서버
+### [Boothlock Server](https://github.com/hong0527/boothlock-server) · 축제 부스 QR 주문 서버
 
 - **목표:** 짧은 기간 운영하는 축제 부스의 계정과 부스 설정을 관리하는 서버.
 - **맡은 작업:** 계정·부스 도메인과 저장 계층을 구현. 부스 설정 API에서 관리자와 직원의 변경 권한을 구분하고 계좌 변경 이력을 같은 트랜잭션에 기록.
@@ -60,27 +63,10 @@
 
 [계정·부스 도메인 PR](https://github.com/hong0527/boothlock-server/pull/1) · [부스 설정 API PR](https://github.com/hong0527/boothlock-server/pull/6)
 
-### 개인 프로젝트 · 실행 GIF
+<details>
+<summary>이미지 캡셔닝과 C 프로젝트 협업 기록</summary>
 
-#### [C 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C) · 콘솔 게임
-
-[![C 테트리스 실제 실행: 게임 시작, 이동과 회전, 즉시 낙하, 종료와 기록 조회](assets/tetris-console-demo.gif)](https://github.com/unknownamed/Tetris-implemented-in-C)
-
-**C · Windows 콘솔** — 게임 시작 → 이동·회전·즉시 낙하 → 종료 → 기록 조회. 원본 C 소스를 컴파일하고 실제 콘솔 출력과 키 입력을 16:9 GIF로 정리했습니다.
-
-[프로젝트·빌드 방법](https://github.com/unknownamed/Tetris-implemented-in-C) · [실행 환경](https://github.com/unknownamed/Tetris-implemented-in-C/blob/master/docs/demo-capture.md)
-
-#### [Workout REST API](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot) · 운동 기록 API
-
-[![Spring 운동 기록 API 실제 요청 응답: 생성, 목록 조회, 수정, 상세 조회와 삭제](assets/spring-workout-api-demo.gif)](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot)
-
-**Java 17 · Spring Boot · H2** — 기록 생성(201) → 조회 → 수정 → 삭제(204). JAR를 빌드·실행한 뒤 받은 실제 HTTP 요청·응답을 16:9 화면으로 구성했습니다.
-
-[프로젝트·API 명세](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot) · [빌드·실행 환경](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot/blob/main/docs/demo-capture.md)
-
-### 다른 협업 프로젝트
-
-#### [Image Processing Team 7](https://github.com/Pongchi/ImageProcessing_Team7) · 이미지 캡셔닝과 Attention 시각화
+### [Image Processing Team 7](https://github.com/Pongchi/ImageProcessing_Team7) · 이미지 캡셔닝과 Attention 시각화
 
 [![원본 코드를 실행한 이미지 캡셔닝 시연: 강아지와 기차 사진의 캡션 생성과 단어별 Attention](assets/image-processing-attention-demo.gif)](docs/image-processing-demo.md)
 
@@ -104,3 +90,23 @@
 - **[Nuguri](https://github.com/Gongdang0314/nuguri)** — C 콘솔 게임의 점프·충돌 오류와 Windows 화면 출력 성능 개선. [커밋](https://github.com/Gongdang0314/nuguri/commit/2d8d2cf05207a56ca1b51a0392ff4f824027607f)
 - **[Diablo](https://github.com/Gongdang0314/diablo)** — C 텍스트 게임의 퀘스트·입력 처리와 실행 오류 수정. [커밋 기록](https://github.com/Gongdang0314/diablo/commits/main/?author=unknownamed)
 - **[Makepic](https://github.com/Gongdang0314/makepic)** — 텍스트 기반 그림판 팀 과제.
+
+</details>
+
+## 개인 프로젝트
+
+### [C 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C) · 콘솔 게임
+
+[![C 테트리스 실제 실행: 게임 시작, 이동과 회전, 즉시 낙하, 종료와 기록 조회](assets/tetris-console-demo.gif)](https://github.com/unknownamed/Tetris-implemented-in-C)
+
+**C · Windows 콘솔** — 게임 시작 → 이동·회전·즉시 낙하 → 종료 → 기록 조회. 원본 C 소스를 컴파일하고 실제 콘솔 출력과 키 입력을 16:9 GIF로 정리했습니다.
+
+[프로젝트·빌드 방법](https://github.com/unknownamed/Tetris-implemented-in-C) · [실행 환경](https://github.com/unknownamed/Tetris-implemented-in-C/blob/master/docs/demo-capture.md)
+
+### [Workout REST API](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot) · 운동 기록 API
+
+[![Spring 운동 기록 API 실제 요청 응답: 생성, 목록 조회, 수정, 상세 조회와 삭제](assets/spring-workout-api-demo.gif)](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot)
+
+**Java 17 · Spring Boot · H2** — 기록 생성(201) → 조회 → 수정 → 삭제(204). JAR를 빌드·실행한 뒤 받은 실제 HTTP 요청·응답을 16:9 화면으로 구성했습니다.
+
+[프로젝트·API 명세](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot) · [빌드·실행 환경](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot/blob/main/docs/demo-capture.md)
