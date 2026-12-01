@@ -40,7 +40,7 @@
 
 <a id="사각사각"></a>
 
-### [사각사각](https://github.com/jeongiryang/SoftwareEngineering_team15_project_-Smart-Edu-Platform) · 학습 관리 플랫폼의 접근성·일정 개선
+### [사각사각](https://github.com/unknownamed/SoftwareEngineering_team15_project_-Smart-Edu-Platform) · 학습 관리 플랫폼의 접근성·일정 개선
 
 [<img src="assets/sagaksagak-desktop-demo.gif" width="720" alt="사각사각 실제 배포 서비스: 접근성 설정, 고대비, 학습 일정과 칸반 상태 변경">](https://sagaksagak-smart-edu.vercel.app/)
 
@@ -66,7 +66,7 @@ Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복
 
 <a id="이미지-캡셔닝"></a>
 
-### [이미지 캡셔닝](https://github.com/Pongchi/ImageProcessing_Team7)
+### [이미지 캡셔닝](https://github.com/unknownamed/ImageProcessing_Team7)
 
 사진을 넣으면 모델이 영어로 한 문장을 만듭니다. 저는 문장 후보를 고르는 Beam Search와, 단어를 생성할 때 모델이 사진의 어디를 보았는지 표시하는 기능을 구현했습니다.
 
@@ -78,13 +78,13 @@ Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복
 
 ### C 팀 과제
 
-- **[Nuguri](https://github.com/Gongdang0314/nuguri)** — C 콘솔 게임의 점프·충돌 오류와 Windows 화면 출력 성능 개선. [커밋](https://github.com/Gongdang0314/nuguri/commit/2d8d2cf05207a56ca1b51a0392ff4f824027607f)
-- **[Diablo](https://github.com/Gongdang0314/diablo)** — C 텍스트 게임의 퀘스트·입력 처리와 실행 오류 수정. [커밋 기록](https://github.com/Gongdang0314/diablo/commits/main/?author=unknownamed)
-- **[Makepic](https://github.com/Gongdang0314/makepic)** — 텍스트 기반 그림판 팀 과제.
+- **[Nuguri](https://github.com/unknownamed/nuguri)** — C 콘솔 게임의 점프·충돌 오류와 Windows 화면 출력 성능 개선. [커밋](https://github.com/Gongdang0314/nuguri/commit/2d8d2cf05207a56ca1b51a0392ff4f824027607f)
+- **[Diablo](https://github.com/unknownamed/diablo)** — C 텍스트 게임의 퀘스트·입력 처리와 실행 오류 수정. [커밋 기록](https://github.com/Gongdang0314/diablo/commits/main/?author=unknownamed)
+- **[Makepic](https://github.com/unknownamed/makepic)** — 텍스트 기반 그림판 팀 과제.
 
 ## 협업 프로젝트
 
-### [W.A.V.E](https://github.com/jeongiryang/wave-barrier-free-gyeongnam) · 경남 무장애 여행 플래너
+### [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam) · 경남 무장애 여행 플래너
 
 한국관광공사 관광데이터 활용 공모전 참가 · 미수상.
 
@@ -94,7 +94,7 @@ Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복
 - **맡은 작업** AI 여행 도구 28개를 일정·지도·저장 화면에 연결하고, 화면을 오가도 입력과 여행 상태가 유지되도록 개선. 공개 시연용 일정과 여행집도 운영 DB에 연결.
 - **결과** 로그인 없이 살펴볼 수 있는 예시 일정 5건과 사진 코스 예시 3건을 제공.
 
-[내 포크](https://github.com/unknownamed/wave-barrier-free-gyeongnam) · [서비스 보기](https://wave-barrier-free-gyeongnam.vercel.app/) · [일정 화면](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/blob/main/docs/screenshots/wave-planner-itinerary-mobile.png) · [여행 도구 연결 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/742) · [시연 자료 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/752)
+[서비스 보기](https://wave-barrier-free-gyeongnam.vercel.app/) · [일정 화면](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/blob/main/docs/screenshots/wave-planner-itinerary-mobile.png) · [여행 도구 연결 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/742) · [시연 자료 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/752)
 
 ### [Living Visetos](https://github.com/unknownamed/living-visetos) · 개인화 패턴 키오스크
 
@@ -118,7 +118,7 @@ LG AX 해커톤 참가 · 미수상.
 
 같은 대회의 하네스에는 CLI가 만든 표·이미지·HTML을 한 화면에서 보는 로컬 뷰어를 제안했습니다. 해당 PR은 병합 없이 종료됐습니다. [하네스 포크](https://github.com/unknownamed/lg-ax-harness) · [뷰어 제안 PR #7](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-harness/pull/7) · [팀 배포 패키지](https://github.com/unknownamed/lg-ax-agent)
 
-### [부스락 · BoothLock](https://github.com/hong0527/boothlock-server)
+### [부스락 · BoothLock](https://github.com/unknownamed/boothlock-server)
 
 국립창원대학교 **W.C.C.(Wolf Campus Crew) 창업동아리**에서 만든 축제 부스용 QR 주문 서버입니다. 손님이 테이블의 QR로 주문하면 운영자가 주문과 입금을 확인하는 흐름을 설계했습니다. [학교 창업동아리 안내](https://mobileapp.changwon.ac.kr/board/detail.do?bno=4404&cateno=null&midx=57&pageIndex=1&postno=1416806)
 
