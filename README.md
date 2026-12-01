@@ -40,10 +40,10 @@
 
 | 프로젝트 | 구현한 내용 |
 | --- | --- |
-| [사각사각](PROJECTS.md#사각사각) | 학습 앱의 글자 크기·고대비·음성 입력 설정, 일정별 복습 알림 |
-| [이미지 캡셔닝](PROJECTS.md#이미지-캡셔닝) | 사진을 설명하는 문장 생성과 단어별로 주목한 영역 시각화 |
-| [데이터 통신](PROJECTS.md#데이터-통신) | 여러 Peer에서 파일 조각을 병렬로 받는 P2P 다운로드 |
-| [오픈소스 실습](PROJECTS.md#수업-오픈소스) | 팀 저장소 이슈 수정과 Pull Request 병합 |
+| [사각사각](https://github.com/jeongiryang/SoftwareEngineering_team15_project_-Smart-Edu-Platform) | 학습 앱의 글자 크기·고대비·음성 입력 설정, 일정별 복습 알림 · [팀 시연 영상](https://www.youtube.com/watch?v=_CGbutTUGhk&t=380s) |
+| [이미지 캡셔닝](https://github.com/Pongchi/ImageProcessing_Team7) | 사진을 설명하는 문장 생성과 단어별로 주목한 영역 시각화 · [생성 결과 시연](assets/image-processing-attention-demo.gif) |
+| [데이터 통신](https://github.com/He6venly/Data_Communication) | 여러 Peer에서 파일 조각을 병렬로 받는 P2P 다운로드 |
+| [오픈소스 실습](https://github.com/Dicaf25/2025OSSW) | 팀 저장소 이슈 수정과 Pull Request 병합 |
 | [Nuguri](https://github.com/Gongdang0314/nuguri) · [Diablo](https://github.com/Gongdang0314/diablo) · [Makepic](https://github.com/Gongdang0314/makepic) | C 팀 과제. 콘솔 게임 2개와 텍스트 그림판 |
 
 ## 협업 프로젝트
