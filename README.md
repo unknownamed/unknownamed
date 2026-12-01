@@ -27,7 +27,7 @@ AI 검사 결과를 검수자가 확인하는 화면, 배차 변경을 기사에
 - **맡은 작업:** AI 여행 도구 28개를 일정·지도·저장 화면에 연결하고, 화면을 오가도 입력과 여행 상태가 유지되도록 개선. 공개 시연용 일정과 여행집도 운영 DB에 연결.
 - **결과:** 로그인 없이 살펴볼 수 있는 예시 일정 5건과 사진 코스 예시 3건을 제공.
 
-[서비스 보기](https://wave-barrier-free-gyeongnam.vercel.app/) · [일정 화면](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/blob/main/docs/screenshots/wave-planner-itinerary-mobile.png) · [여행 도구 연결 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/742) · [시연 자료 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/752)
+[내 포크](https://github.com/unknownamed/wave-barrier-free-gyeongnam) · [서비스 보기](https://wave-barrier-free-gyeongnam.vercel.app/) · [일정 화면](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/blob/main/docs/screenshots/wave-planner-itinerary-mobile.png) · [여행 도구 연결 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/742) · [시연 자료 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/752)
 
 ### [사각사각](https://github.com/jeongiryang/SoftwareEngineering_team15_project_-Smart-Edu-Platform) · 학습 관리 플랫폼의 접근성·일정 개선
 
@@ -43,9 +43,9 @@ AI 검사 결과를 검수자가 확인하는 화면, 배차 변경을 기사에
 
 [서비스 보기](https://sagaksagak-smart-edu.vercel.app/) · [팀 시연 영상](https://www.youtube.com/watch?v=_CGbutTUGhk&t=380s) · [접근성·일정 개선 PR](https://github.com/jeongiryang/SoftwareEngineering_team15_project_-Smart-Edu-Platform/pull/209)
 
-### [Living Visetos](https://github.com/woohyun212/living-visetos) · 개인화 패턴 키오스크
+### [Living Visetos](https://github.com/unknownamed/living-visetos) · 개인화 패턴 키오스크
 
-[![Living Visetos 로컬 데모: 입력 색상 추출, 패턴 타일 생성, 3D 가방 적용](assets/living-visetos-pattern-demo.gif)](https://github.com/woohyun212/living-visetos)
+[![Living Visetos 로컬 데모: 입력 색상 추출, 패턴 타일 생성, 3D 가방 적용](assets/living-visetos-pattern-demo.gif)](https://github.com/unknownamed/living-visetos)
 
 저장소의 모의 카메라 데모를 직접 실행한 PC 화면: 특징값·색상 → L1 패턴 타일 → 3D 가방 적용. 실제 관객용 무대는 세로형 키오스크입니다.
 
@@ -53,7 +53,13 @@ AI 검사 결과를 검수자가 확인하는 화면, 배차 변경을 기사에
 - **맡은 작업:** `FeatureSeed`를 받아 1024×1024 패턴 타일을 만드는 F-02 엔진 구현. 움직임에 따른 반복 밀도, 리듬에 따른 모티프 변화, 입력 색상과 세션별 변주를 반영.
 - **결과:** 같은 시드로 같은 패턴을 재현하고, 생성한 타일을 실루엣·가방 화면에 전달.
 
-[패턴 엔진 PR](https://github.com/woohyun212/living-visetos/pull/2) · [로컬 데모 실행 방법](https://github.com/woohyun212/living-visetos#실행)
+[패턴 생성 코드](https://github.com/unknownamed/living-visetos/tree/HEAD/src/pattern) · [로컬 데모 실행 방법](https://github.com/unknownamed/living-visetos#실행)
+
+### [LG AX 해커톤](https://github.com/unknownamed/lg-ax-2026) · 상품기획 에이전트
+
+기획안에서 일부 항목을 다시 생성할 때, 수정 횟수가 한도를 넘거나 오류가 없는 이웃 항목까지 삭제되던 문제를 고쳤습니다. 원문 근거와 비교·요약을 보존하는 변경이 팀 저장소에 병합됐습니다. [구현 PR #251](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/251)
+
+같은 대회의 하네스에는 CLI가 만든 표·이미지·HTML을 한 화면에서 보는 로컬 뷰어를 제안했습니다. 해당 PR은 병합 없이 종료됐습니다. [하네스 포크](https://github.com/unknownamed/lg-ax-harness) · [뷰어 제안 PR #7](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-harness/pull/7) · [팀 배포 패키지](https://github.com/unknownamed/lg-ax-agent)
 
 ### [Boothlock Server](https://github.com/hong0527/boothlock-server) · 축제 부스 QR 주문 서버
 
@@ -64,7 +70,15 @@ AI 검사 결과를 검수자가 확인하는 화면, 배차 변경을 기사에
 [계정·부스 도메인 PR](https://github.com/hong0527/boothlock-server/pull/1) · [부스 설정 API PR](https://github.com/hong0527/boothlock-server/pull/6)
 
 <details>
-<summary>이미지 캡셔닝과 C 프로젝트 협업 기록</summary>
+<summary>수업 협업 프로젝트 · 네트워크, 이미지 처리, C, 오픈소스</summary>
+
+### [데이터 통신](https://github.com/unknownamed/Data_Communication) · 분산 통신과 P2P 다운로드
+
+Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복귀하면 Tracker에 다시 등록하도록 구현했습니다. [병합된 P2P 구현 PR #47](https://github.com/He6venly/Data_Communication/pull/47)
+
+### [오픈소스 소프트웨어 실습](https://github.com/unknownamed/2025OSSW)
+
+팀 저장소의 이슈를 포크에서 수정하고 PR을 통해 병합하는 협업 과정을 실습했습니다. [병합된 PR #4](https://github.com/Dicaf25/2025OSSW/pull/4)
 
 ### [Image Processing Team 7](https://github.com/Pongchi/ImageProcessing_Team7) · 이미지 캡셔닝과 Attention 시각화
 
