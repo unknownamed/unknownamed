@@ -1,8 +1,6 @@
 # 황대겸
 
-국립창원대학교 컴퓨터공학과에서 공부하고 있습니다.
-
-<sub>3학년 · 학번 20223149</sub>
+국립창원대학교 컴퓨터공학과 3학년에 재학 중입니다. <sub>학번 20223149</sub>
 
 [수상 프로젝트](#수상-프로젝트) · [수업 팀 프로젝트](#수업-팀-프로젝트) · [협업 프로젝트](#협업-프로젝트) · [개인 학습·실습](#개인-학습실습)
 
@@ -12,7 +10,7 @@
 
 **스마트물류 문제해결 경진대회 2등 · 최우수상(창원특례시장상)**
 
-부산항 신항의 반입 마감이 바뀔 때, 기존 배차를 최대한 유지하는 최적화 엔진을 맡았습니다.
+부산항 신항에서 컨테이너 반입 마감이 바뀌면, 기존 배차를 최대한 유지하면서 새 일정을 찾는 최적화 엔진을 개발했습니다.
 
 <a href="https://github.com/unknownamed/banipmatch-public/releases/download/competition-2026/banipmatch-presentation-demo.mp4"><img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/usage-flow.gif" width="600" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연"></a>
 
@@ -22,7 +20,7 @@
 
 **2026 영원톤 2등** · 창원대 멋쟁이사자처럼 1기
 
-청소년이 고민을 한 문장으로 적고 오늘 해볼 작은 행동을 고르는 웹 앱입니다.
+고민을 한 문장으로 적으면 공감 답변과 행동 카드 세 장을 받습니다. 청소년이 오늘 해볼 일을 직접 고르는 웹 앱입니다.
 
 <a href="https://github.com/unknownamed/ongi/blob/main/docs/presentation/demo.gif"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/presentation/demo.gif" width="600" alt="온기에서 공감 답변을 읽고 행동 카드를 고르는 실제 시연"></a>
 
@@ -32,11 +30,11 @@
 
 **하노이 글로벌 산학 해커톤 3등 · 최우수상(FPT코리아상)**
 
-부품 사진에서 검수자가 지정한 위치와 의견을 한국어·영어·베트남어 검사 보고서로 저장합니다.
+검수자가 사진에서 표시한 부위와 판정 이유를 한 보고서에 남깁니다. 검사 부위의 좌표를 복원하고 저장된 결과를 다시 여는 코드를 구현했습니다.
 
 <a href="https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4"><img src="https://raw.githubusercontent.com/unknownamed/vietnam-inspection-public/main/docs/demo/inspection-demo.gif" width="600" alt="한국어 시연 영상 중 검사 부위를 검토하는 장면"></a>
 
-[한국어 시연 영상](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4) · [검사 구현과 테스트](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/implementation.md)
+[한국어 시연 영상](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4) · [내가 구현한 검사 코드](https://github.com/unknownamed/vietnam-inspection-public/blob/main/archive/harness/README.md)
 
 ## 수업 팀 프로젝트
 
@@ -62,7 +60,8 @@
 
 | 분야 | 실습 저장소 |
 | --- | --- |
-| 웹·API | [Django 블로그](https://github.com/unknownamed/Django-Girls-tutorial-follow) → [REST API 구현](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework) → [ViewSet 리팩터링](https://github.com/unknownamed/Django-REST-Framework-Refactoring)<br>[Focus Todos](https://github.com/unknownamed/Full-stack-CRUD-App-Deployment) · [Spring 운동 기록 API](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot) · [REST 설계 노트](https://github.com/unknownamed/Understanding-REST-API) |
+| Django | [Django 블로그](https://github.com/unknownamed/Django-Girls-tutorial-follow) → [REST API 구현](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework) → [ViewSet 리팩터링](https://github.com/unknownamed/Django-REST-Framework-Refactoring) |
+| 웹·API | [Focus Todos](https://github.com/unknownamed/Full-stack-CRUD-App-Deployment) · [Spring 운동 기록 API](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot) · [REST 설계 노트](https://github.com/unknownamed/Understanding-REST-API) |
 | 데이터·머신러닝 | [해충 이미지 분류](https://github.com/unknownamed/Deep-Learning-Basics) · [MariaDB 실습 보고서](https://github.com/unknownamed/SQL-Exercise-Report) |
 | 네트워크 | [TCP·UDP 에코 서버와 전송 속도 실험](https://github.com/unknownamed/Basic-TCP-and-UDP-Implementation) |
 | C 프로그래밍 | [콘솔 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C) |
