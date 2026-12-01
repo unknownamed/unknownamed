@@ -127,7 +127,7 @@ LG AX 해커톤 참가 · 미수상.
 
 [계정·부스 도메인 PR](https://github.com/hong0527/boothlock-server/pull/1) · [부스 설정 API PR](https://github.com/hong0527/boothlock-server/pull/6)
 
-### 창원시 AI·데이터 활용 공모전
+### [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md)
 
 지역 문제를 공공데이터로 분석하기 위해 팀에서 주제 후보와 이용 가능한 데이터를 검토했습니다. [창원시 공모 안내](https://www.mokpo.ac.kr/bbs/www/148/126802/download.do)
 

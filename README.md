@@ -54,7 +54,7 @@
 | [부스락](https://github.com/unknownamed/boothlock-server) | 국립창원대 W.C.C. 창업동아리. 축제 부스 QR 주문 서버의 계정 관리와 부스 설정 API 구현 |
 | [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam) | 관광데이터 활용 공모전 참가(미수상). 무장애 여행 도구를 일정·지도·저장 화면에 연결 |
 | [LG AX](https://github.com/unknownamed/lg-ax-2026) | LG AX 해커톤 참가(미수상). 상품 기획안 일부를 다시 생성할 때 다른 항목까지 지워지는 오류 수정 |
-| 창원시 AI·데이터 활용 공모전 | 공공데이터로 풀 수 있는 지역 문제와 분석 주제의 실현 가능성을 검토한 팀 기획 |
+| [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 공공데이터로 풀 수 있는 지역 문제와 분석 주제의 실현 가능성을 검토한 팀 기획 |
 
 ## 개인 학습·실습
 
