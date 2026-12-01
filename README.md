@@ -2,6 +2,16 @@
 
 공개 협업 프로젝트를 모았습니다. 역할과 결과는 확인 가능한 PR·커밋을 기준으로 적었습니다. [전체 저장소](https://github.com/unknownamed?tab=repositories) · [작성한 PR](https://github.com/pulls?q=is%3Apr+author%3Aunknownamed)
 
+### 대회 수상 프로젝트
+
+| 대회 · 주최 | 프로젝트 | 수상 |
+| --- | --- | --- |
+| 하노이 글로벌 산학 해커톤 · 과학기술정보통신부·정보통신기획평가원 | [M&C 부품 외관 검사 도우미](https://github.com/unknownamed/vietnam-inspection-public) · [시연 영상](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4) | 최우수상 · FPT코리아상 (3등) |
+| 국립창원대 스마트물류 문제해결 경진대회 | [반입맞춤](https://github.com/unknownamed/banipmatch-public) · 부산항 신항 배차 조정 | 최우수상 · 창원특례시장상 |
+| 영원톤 · 경성대·국립창원대 멋쟁이사자처럼 | [온기](https://github.com/unknownamed/ongi) · 청소년의 고민을 작은 행동으로 잇는 웹 서비스 | 2등 |
+
+[베트남 해커톤 학교 기사](https://www.changwon.ac.kr/portal/na/ntt/selectNttInfo.do?mi=13606&nttSn=1437157) · [영원톤 행사 안내](https://luma.com/xcqt808i)
+
 ### 대표 프로젝트
 
 #### [W.A.V.E](https://github.com/jeongiryang/wave-barrier-free-gyeongnam) · 경남 무장애 여행 플래너
