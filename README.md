@@ -109,6 +109,13 @@ Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복
 
 ## 개인 프로젝트
 
+| 분야 | 프로젝트와 자료 |
+| --- | --- |
+| 네트워크 | [TCP·UDP 에코 통신과 전송 속도 실험](https://github.com/unknownamed/Basic-TCP-and-UDP-Implementation) · 실제 콘솔 시연과 실험 보고서 |
+| 데이터·머신러닝 | [SQL 실습 보고서](https://github.com/unknownamed/SQL-Exercise-Report) · [해충 이미지 분류와 학습 노트](https://github.com/unknownamed/Deep-Learning-Basics) |
+| 웹 개발 | [Focus Todos](https://github.com/unknownamed/Full-stack-CRUD-App-Deployment) · [Django 블로그](https://github.com/unknownamed/Django-Girls-tutorial-follow) → [REST API](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework) → [리팩터링](https://github.com/unknownamed/Django-REST-Framework-Refactoring) |
+| 개발 기초 | [REST API 노트](https://github.com/unknownamed/Understanding-REST-API) · [Git 명령 실습](https://github.com/unknownamed/Git-practice) · [Git 참고서](https://github.com/unknownamed/Git-GitHub-Quick-Reference-Guide) · [Git 연습장](https://github.com/unknownamed/Git-GitHub-playground) · [오픈소스 실습](https://github.com/unknownamed/2025opensrcsw) |
+
 ### [C 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C) · 콘솔 게임
 
 [![C 테트리스 실제 실행: 게임 시작, 이동과 회전, 즉시 낙하, 종료와 기록 조회](assets/tetris-console-demo.gif)](https://github.com/unknownamed/Tetris-implemented-in-C)
