@@ -42,7 +42,7 @@
 | --- | --- |
 | [사각사각](https://github.com/unknownamed/SoftwareEngineering_team15_project_-Smart-Edu-Platform/blob/main/README.md#사각사각) | 학습 계획과 복습을 돕는 앱. 고대비·음성 입력과 일정별 복습 알림을 개선했습니다. |
 | [이미지 캡셔닝](https://github.com/unknownamed/ImageProcessing_Team7/blob/master/README.md#이미지-캡셔닝--사진-한-장을-영어-문장으로) | 사진을 영어 문장으로 설명하고, 각 단어를 고를 때 모델이 본 영역을 표시합니다. |
-| [데이터 통신](https://github.com/unknownamed/Data_Communication/blob/main/README.md#데이터-통신--분산-작업과-p2p-다운로드) | 여러 컴퓨터가 작업을 나눠 처리하고, 파일 조각을 병렬로 내려받습니다. |
+| [데이터 통신](https://github.com/unknownamed/Data_Communication/blob/main/README.md#데이터-통신--분산-작업과-p2p-다운로드) | 분산 저장, 좌석 예매, P2P 파일 공유 등 네트워크 시스템을 다룬 여섯 과제입니다. |
 | [오픈소스 협업 실습](https://github.com/unknownamed/2025OSSW/blob/master/README.md#오픈소스-소프트웨어--이슈에서-병합까지) | 팀원의 이슈를 받아 프로그램의 제목 출력과 줄거리를 수정하고 PR로 병합했습니다. |
 | [Nuguri](https://github.com/unknownamed/nuguri/blob/main/README.md#nuguri--터미널에서-달리는-너구리) | 발판을 뛰어 코인을 모으는 C 게임. 점프 중 충돌과 화면 출력 문제를 고쳤습니다. |
 | [Diablo](https://github.com/unknownamed/diablo/blob/main/README.md#diablo--창원을-배경으로-한-텍스트-rpg) | 직업을 골라 퀘스트와 전투를 진행하는 C 텍스트 RPG. 입력과 퀘스트 처리를 개선했습니다. |
@@ -53,7 +53,7 @@
 | 프로젝트 | 한 줄 소개 |
 | --- | --- |
 | [리빙 비세토스](https://github.com/unknownamed/living-visetos/blob/main/README.md#리빙-비세토스-living-visetos) | 관객의 색과 움직임을 가방 패턴으로 바꾸는 키오스크. 멋쟁이사자처럼 대학 중앙 해커톤 참가(미수상). |
-| [부스락](https://github.com/unknownamed/boothlock-server/blob/main/README.md#부스락--축제-부스-qr-주문) | 축제 부스 QR 주문 서비스의 계정 관리와 부스 설정 API를 맡았습니다. 국립창원대 W.C.C. 창업동아리 활동입니다. |
+| [부스락](https://github.com/unknownamed/boothlock-server/blob/main/README.md#부스락--축제-부스-qr-주문) | 손님은 테이블 QR로 주문하고 운영진은 주문·입금·퇴실을 관리합니다. 국립창원대 W.C.C. 창업동아리 프로젝트입니다. |
 | [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam/blob/main/README.md#wave--경남-무장애-여행-플래너) | 편의시설을 확인하고 경남 여행 일정을 짜는 무장애 여행 플래너. 관광데이터 활용 공모전 참가(미수상). |
 | [LG AX 상품기획](https://github.com/unknownamed/lg-ax-2026/blob/main/README.md#lg-ax--주방-가전-상품기획-에이전트) | 고객 후기와 제품 사양을 대조해 개선안을 만드는 도구. LG AX 해커톤 참가(미수상). |
 | [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 누비자 대여 기록을 월별로 집계하고, 계절별 비교에서 제외해야 할 자료 공백을 확인했습니다. |
