@@ -122,6 +122,8 @@ LG AX 해커톤 참가 · 미수상.
 
 국립창원대학교 **W.C.C.(Wolf Campus Crew) 창업동아리**에서 만든 축제 부스용 QR 주문 서버입니다. 손님이 테이블의 QR로 주문하면 운영자가 주문과 입금을 확인하는 흐름을 설계했습니다. [학교 창업동아리 안내](https://mobileapp.changwon.ac.kr/board/detail.do?bno=4404&cateno=null&midx=57&pageIndex=1&postno=1416806)
 
+<img src="https://raw.githubusercontent.com/unknownamed/boothlock-server/d837f4b2c716763f2f03d68a6d693eb8e54ab609/docs/demo/walkthrough.gif" width="350" alt="점포명을 변경하고 손님 화면에서 달빛 축제 부스를 확인하는 시연">
+
 - **맡은 작업** 계정·부스 도메인과 저장 계층을 구현. 부스 설정 API에서 관리자와 직원의 변경 권한을 구분하고 계좌 변경 이력을 같은 트랜잭션에 기록.
 - **결과** 관리자 변경은 허용하고 직원의 계좌 변경은 거부하는 권한 검증, 빈 요청 검증, 동일 값 재요청 처리를 확인.
 

@@ -12,7 +12,7 @@
 
 부산항 신항에서 컨테이너 반입 마감이 바뀌면, 기존 배차를 최대한 유지하면서 새 일정을 찾는 최적화 엔진을 개발했습니다.
 
-<a href="https://github.com/unknownamed/banipmatch-public/releases/download/competition-2026/banipmatch-presentation-demo.mp4"><img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/usage-flow.gif" width="600" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연"></a>
+<img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/usage-flow.gif" width="600" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연">
 
 [발표 시연 영상 · 56초](https://github.com/unknownamed/banipmatch-public/releases/download/competition-2026/banipmatch-presentation-demo.mp4)
 
@@ -22,7 +22,7 @@
 
 고민을 한 문장으로 적으면 공감 답변과 행동 카드 세 장을 받습니다. 청소년이 오늘 해볼 일을 직접 고르는 웹 앱입니다.
 
-<a href="https://github.com/unknownamed/ongi/blob/main/docs/presentation/demo.gif"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/presentation/demo.gif" width="600" alt="온기에서 공감 답변을 읽고 행동 카드를 고르는 실제 시연"></a>
+<img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/presentation/demo.gif" width="600" alt="온기에서 공감 답변을 읽고 행동 카드를 고르는 실제 시연">
 
 [서비스 체험](https://ongi-vercel.vercel.app) · [대회 소개와 일정](docs/competition/yeongwonthon-event.png)
 
@@ -51,10 +51,15 @@
 | 프로젝트 | 활동과 기여 |
 | --- | --- |
 | [리빙 비세토스](https://github.com/unknownamed/living-visetos) | 창원대 멋쟁이사자처럼 1기 · 대학 14기 중앙 해커톤 참가(미수상). 관객의 색과 움직임으로 가방 패턴을 만드는 엔진 구현 |
-| [부스락](https://github.com/unknownamed/boothlock-server) | 국립창원대 W.C.C. 창업동아리. 축제 부스 QR 주문 서버의 계정 관리와 부스 설정 API 구현 |
 | [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam) | 관광데이터 활용 공모전 참가(미수상). 무장애 여행 도구를 일정·지도·저장 화면에 연결 |
 | [LG AX](https://github.com/unknownamed/lg-ax-2026) | LG AX 해커톤 참가(미수상). 상품 기획안 일부를 다시 생성할 때 다른 항목까지 지워지는 오류 수정 |
 | [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 공공데이터로 풀 수 있는 지역 문제와 분석 주제의 실현 가능성을 검토한 팀 기획 |
+
+### [부스락](https://github.com/unknownamed/boothlock-server)
+
+국립창원대 W.C.C. 창업동아리에서 만든 축제 부스 QR 주문 서비스입니다. 계정 관리와 부스 설정 API를 맡았습니다. 운영자가 바꾼 점포명이 손님에게 어떻게 보이는지 아래에서 볼 수 있습니다.
+
+<img src="https://raw.githubusercontent.com/unknownamed/boothlock-server/d837f4b2c716763f2f03d68a6d693eb8e54ab609/docs/demo/walkthrough.gif" width="350" alt="점포명을 변경하고 손님 화면에서 달빛 축제 부스를 확인하는 시연">
 
 ## 개인 학습·실습
 
