@@ -6,7 +6,7 @@
 
 ## 수상 프로젝트
 
-### [반입맞춤](https://github.com/unknownamed/banipmatch-public)
+### [반입맞춤](https://github.com/unknownamed/banipmatch-public#readme)
 
 **스마트물류 문제해결 경진대회 2등 · 최우수상(창원특례시장상)**
 
@@ -16,7 +16,7 @@
 
 [발표 시연 영상 · 56초](https://github.com/unknownamed/banipmatch-public/releases/download/competition-2026/banipmatch-presentation-demo.mp4)
 
-### [온기](https://github.com/unknownamed/ongi)
+### [온기](https://github.com/unknownamed/ongi#readme)
 
 **2026 영원톤 2등** · 창원대 멋쟁이사자처럼 1기
 
@@ -26,7 +26,7 @@
 
 [서비스 체험](https://ongi-vercel.vercel.app) · [대회 소개와 일정](docs/competition/yeongwonthon-event.png)
 
-### [M&C 부품 외관 검사 도우미](https://github.com/unknownamed/vietnam-inspection-public)
+### [M&C 부품 외관 검사 도우미](https://github.com/unknownamed/vietnam-inspection-public#readme)
 
 **하노이 글로벌 산학 해커톤 3등 · 최우수상(FPT코리아상)**
 
@@ -38,33 +38,43 @@
 
 ## 수업 팀 프로젝트
 
-| 프로젝트 | 구현한 내용 |
+| 프로젝트 | 한 줄 소개 |
 | --- | --- |
-| [사각사각](https://github.com/unknownamed/SoftwareEngineering_team15_project_-Smart-Edu-Platform) | 학생이 일정을 세우고 복습하는 학습 앱. 글자 크기·고대비·음성 입력과 복습 알림을 개선 |
-| [이미지 캡셔닝](https://github.com/unknownamed/ImageProcessing_Team7) | 사진 한 장에서 영어 설명을 생성. 단어를 선택할 때 모델이 본 영역을 시각화 |
-| [데이터 통신](https://github.com/unknownamed/Data_Communication) | 여러 컴퓨터에서 파일 조각을 동시에 받는 P2P 다운로드와 연결 복구 구현 |
-| [오픈소스 실습](https://github.com/unknownamed/2025OSSW) | 팀 저장소 이슈 수정과 Pull Request 병합 |
-| [Nuguri](https://github.com/unknownamed/nuguri) · [Diablo](https://github.com/unknownamed/diablo) · [Makepic](https://github.com/unknownamed/makepic) | C 팀 과제. 콘솔 게임 2개와 텍스트 그림판 |
+| [사각사각](https://github.com/unknownamed/SoftwareEngineering_team15_project_-Smart-Edu-Platform#readme) | 학습 계획과 복습을 돕는 앱. 고대비·음성 입력과 일정별 복습 알림을 개선했습니다. |
+| [이미지 캡셔닝](https://github.com/unknownamed/ImageProcessing_Team7#readme) | 사진을 영어 문장으로 설명하고, 각 단어를 고를 때 모델이 본 영역을 표시합니다. |
+| [데이터 통신](https://github.com/unknownamed/Data_Communication#readme) | 여러 컴퓨터가 작업을 나눠 처리하고, 파일 조각을 병렬로 내려받습니다. |
+| [오픈소스 협업 실습](https://github.com/unknownamed/2025OSSW#readme) | 팀원의 이슈를 받아 프로그램의 제목 출력과 줄거리를 수정하고 PR로 병합했습니다. |
+| [Nuguri](https://github.com/unknownamed/nuguri#readme) | 발판을 뛰어 코인을 모으는 C 게임. 점프 중 충돌과 화면 출력 문제를 고쳤습니다. |
+| [Diablo](https://github.com/unknownamed/diablo#readme) | 직업을 골라 퀘스트와 전투를 진행하는 C 텍스트 RPG. 입력과 퀘스트 처리를 개선했습니다. |
+| [Makepic](https://github.com/unknownamed/makepic#readme) | 키보드로 문자를 찍어 그림을 그리고, 좌표와 문자를 파일로 저장하는 터미널 그림판입니다. |
 
 ## 협업 프로젝트
 
-| 프로젝트 | 활동과 기여 |
+| 프로젝트 | 한 줄 소개 |
 | --- | --- |
-| [리빙 비세토스](https://github.com/unknownamed/living-visetos) | 창원대 멋쟁이사자처럼 1기 · 대학 14기 중앙 해커톤 참가(미수상). 관객의 색과 움직임으로 가방 패턴을 만드는 엔진 구현 |
-| [부스락](https://github.com/unknownamed/boothlock-server) | 국립창원대 W.C.C. 창업동아리의 축제 부스 QR 주문 서비스. 계정 관리와 부스 설정 API 구현 |
-| [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam) | 관광데이터 활용 공모전 참가(미수상). 무장애 여행 도구를 일정·지도·저장 화면에 연결 |
-| [LG AX](https://github.com/unknownamed/lg-ax-2026) | LG AX 해커톤 참가(미수상). 상품 기획안 일부를 다시 생성할 때 다른 항목까지 지워지는 오류 수정 |
-| [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 누비자 대여 기록의 월별 공백을 확인하고 공공데이터로 비교할 수 있는 범위를 검토 |
+| [리빙 비세토스](https://github.com/unknownamed/living-visetos#readme) | 관객의 색과 움직임을 가방 패턴으로 바꾸는 키오스크. 멋쟁이사자처럼 대학 중앙 해커톤 참가(미수상). |
+| [부스락](https://github.com/unknownamed/boothlock-server#readme) | 축제 부스 QR 주문 서비스의 계정 관리와 부스 설정 API를 맡았습니다. 국립창원대 W.C.C. 창업동아리 활동입니다. |
+| [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam#readme) | 편의시설을 확인하고 경남 여행 일정을 짜는 무장애 여행 플래너. 관광데이터 활용 공모전 참가(미수상). |
+| [LG AX 상품기획](https://github.com/unknownamed/lg-ax-2026#readme) | 고객 후기와 제품 사양을 대조해 개선안을 만드는 도구. LG AX 해커톤 참가(미수상). |
+| [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 누비자 대여 기록을 월별로 집계하고, 계절별 비교에서 제외해야 할 자료 공백을 확인했습니다. |
 
 ## 개인 학습·실습
 
-| 분야 | 실습 저장소 |
+| 프로젝트 | 한 줄 소개 |
 | --- | --- |
-| Django | [Django 블로그](https://github.com/unknownamed/Django-Girls-tutorial-follow) → [REST API 구현](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework) → [ViewSet 리팩터링](https://github.com/unknownamed/Django-REST-Framework-Refactoring) |
-| 웹·API | [Focus Todos](https://github.com/unknownamed/Full-stack-CRUD-App-Deployment) · [Spring 운동 기록 API](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot) · [REST 설계 노트](https://github.com/unknownamed/Understanding-REST-API) |
-| 데이터·머신러닝 | [해충 이미지 분류](https://github.com/unknownamed/Deep-Learning-Basics) · [MariaDB 실습 보고서](https://github.com/unknownamed/SQL-Exercise-Report) |
-| 네트워크 | [TCP·UDP 에코 서버와 전송 속도 실험](https://github.com/unknownamed/Basic-TCP-and-UDP-Implementation) |
-| C 프로그래밍 | [콘솔 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C) |
-| Git·오픈소스 | [Git 연습장](https://github.com/unknownamed/Git-GitHub-playground) · [명령어별 실습](https://github.com/unknownamed/Git-practice) · [Git·GitHub 참고서](https://github.com/unknownamed/Git-GitHub-Quick-Reference-Guide) · [오픈소스 소프트웨어 실습](https://github.com/unknownamed/2025opensrcsw) |
+| [Django 블로그](https://github.com/unknownamed/Django-Girls-tutorial-follow#readme) | 글을 작성·수정하고 목록과 상세 화면에서 읽는 웹 블로그입니다. |
+| [Django REST API](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework#readme) | 블로그 게시글을 JSON으로 조회·수정하도록 직렬화와 인증을 적용했습니다. |
+| [Django ViewSet](https://github.com/unknownamed/Django-REST-Framework-Refactoring#readme) | 같은 게시글 API를 ViewSet과 Router로 재구성하고 요청별 동작을 비교했습니다. |
+| [Focus Todos](https://github.com/unknownamed/Full-stack-CRUD-App-Deployment#readme) | 할 일을 추가하고 완료 처리하거나 삭제하는 풀스택 웹 앱입니다. |
+| [Spring 운동 기록 API](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot#readme) | 운동 기록을 생성·조회·수정·삭제하는 Spring Boot API입니다. |
+| [REST 설계 노트](https://github.com/unknownamed/Understanding-REST-API#readme) | HTTP 자원·메서드·상태 코드를 기준으로 API를 설계하는 방법을 정리했습니다. |
+| [해충 이미지 분류 노트](https://github.com/unknownamed/Deep-Learning-Basics#readme) | 노트북에 입력한 예시 값으로 해충 분류 단계별 정확도와 혼동 행렬 읽는 법을 살펴봅니다. |
+| [MariaDB SQL 실습](https://github.com/unknownamed/SQL-Exercise-Report#readme) | 수강신청 데이터를 조인하고 과목별 신청 인원을 집계합니다. |
+| [TCP·UDP 통신 실험](https://github.com/unknownamed/Basic-TCP-and-UDP-Implementation#readme) | 에코 서버와 클라이언트를 만들고 지연·손실 조건에서 전송 속도를 비교했습니다. |
+| [C 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C#readme) | 콘솔에서 블록을 회전·낙하시키고 줄 삭제와 게임 기록을 처리합니다. |
+| [Git 연습장](https://github.com/unknownamed/Git-GitHub-playground#readme) | 텍스트 파일의 변경을 커밋하고 이력을 따라가는 기초 실습입니다. |
+| [Git 명령 실습](https://github.com/unknownamed/Git-practice#readme) | 변경을 스테이징하고 커밋하는 과정을 명령별 사례로 정리했습니다. |
+| [Git·GitHub 참고서](https://github.com/unknownamed/Git-GitHub-Quick-Reference-Guide#readme) | 복제부터 포크와 Pull Request까지 협업할 때 쓰는 명령과 절차를 정리했습니다. |
+| [오픈소스 폴더 구성 실습](https://github.com/unknownamed/2025opensrcsw#readme) | 소스·문서·테스트 파일을 나누어 배치하고 Git으로 변경 이력을 확인합니다. |
 
 [프로젝트별 시연과 기여 기록](PROJECTS.md) · [대회 안내와 학교 기사](docs/competition/README.md)
