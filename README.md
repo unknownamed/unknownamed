@@ -40,9 +40,9 @@
 
 | 프로젝트 | 구현한 내용 |
 | --- | --- |
-| [사각사각](https://github.com/unknownamed/SoftwareEngineering_team15_project_-Smart-Edu-Platform) | 학습 앱의 글자 크기·고대비·음성 입력 설정, 일정별 복습 알림 · [팀 시연 영상](https://www.youtube.com/watch?v=_CGbutTUGhk&t=380s) |
-| [이미지 캡셔닝](https://github.com/unknownamed/ImageProcessing_Team7) | 사진을 설명하는 문장 생성과 단어별로 주목한 영역 시각화 · [생성 결과 시연](assets/image-processing-attention-demo.gif) |
-| [데이터 통신](https://github.com/unknownamed/Data_Communication) | 여러 Peer에서 파일 조각을 병렬로 받는 P2P 다운로드 |
+| [사각사각](https://github.com/unknownamed/SoftwareEngineering_team15_project_-Smart-Edu-Platform) | 학생이 일정을 세우고 복습하는 학습 앱. 글자 크기·고대비·음성 입력과 복습 알림을 개선 |
+| [이미지 캡셔닝](https://github.com/unknownamed/ImageProcessing_Team7) | 사진 한 장에서 영어 설명을 생성. 단어를 선택할 때 모델이 본 영역을 시각화 |
+| [데이터 통신](https://github.com/unknownamed/Data_Communication) | 여러 컴퓨터에서 파일 조각을 동시에 받는 P2P 다운로드와 연결 복구 구현 |
 | [오픈소스 실습](https://github.com/unknownamed/2025OSSW) | 팀 저장소 이슈 수정과 Pull Request 병합 |
 | [Nuguri](https://github.com/unknownamed/nuguri) · [Diablo](https://github.com/unknownamed/diablo) · [Makepic](https://github.com/unknownamed/makepic) | C 팀 과제. 콘솔 게임 2개와 텍스트 그림판 |
 
@@ -53,7 +53,7 @@
 | [리빙 비세토스](https://github.com/unknownamed/living-visetos) | 창원대 멋쟁이사자처럼 1기 · 대학 14기 중앙 해커톤 참가(미수상). 관객의 색과 움직임으로 가방 패턴을 만드는 엔진 구현 |
 | [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam) | 관광데이터 활용 공모전 참가(미수상). 무장애 여행 도구를 일정·지도·저장 화면에 연결 |
 | [LG AX](https://github.com/unknownamed/lg-ax-2026) | LG AX 해커톤 참가(미수상). 상품 기획안 일부를 다시 생성할 때 다른 항목까지 지워지는 오류 수정 |
-| [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 공공데이터로 풀 수 있는 지역 문제와 분석 주제의 실현 가능성을 검토한 팀 기획 |
+| [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 누비자 대여 기록의 월별 공백을 확인하고 공공데이터로 비교할 수 있는 범위를 검토 |
 
 ### [부스락](https://github.com/unknownamed/boothlock-server)
 

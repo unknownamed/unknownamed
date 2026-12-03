@@ -56,7 +56,11 @@
 
 ### [데이터 통신](https://github.com/unknownamed/Data_Communication) · 분산 통신과 P2P 다운로드
 
-Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복귀하면 Tracker에 다시 등록하도록 구현했습니다. [병합된 P2P 구현 PR #47](https://github.com/He6venly/Data_Communication/pull/47)
+기본 브랜치의 분산 저장 과제에서는 네 작업자가 24개 작업을 처리하고, 중단된 작업을 다시 배정하는 과정을 확인할 수 있습니다.
+
+<img src="https://raw.githubusercontent.com/unknownamed/Data_Communication/main/docs/demo/walkthrough.gif" width="680" alt="네 작업자가 분산 저장 요청을 처리하고 남은 일을 재배정하는 실행 기록">
+
+후속 P2P 과제에서는 Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복귀하면 Tracker에 다시 등록하도록 구현했습니다. [병합된 P2P 구현 PR #47](https://github.com/He6venly/Data_Communication/pull/47)
 
 <a id="수업-오픈소스"></a>
 
@@ -112,7 +116,9 @@ Peer가 필요한 파일 조각을 골라 병렬로 내려받고, 중단 후 복
 
 ### [LG AX 해커톤](https://github.com/unknownamed/lg-ax-2026) · 상품기획 에이전트
 
-LG AX 해커톤 참가 · 미수상.
+주방 가전 기획자가 고객 후기와 기존 제품 사양을 대조하고, 근거를 확인하며 개선안을 작성하는 도구입니다. 국립창원대 LG AX 해커톤에 참가했습니다(미수상).
+
+<img src="https://raw.githubusercontent.com/unknownamed/lg-ax-2026/main/docs/demo/walkthrough.gif" width="680" alt="시험용 자료로 후기와 제품 정보를 대조하고 기획 요청을 입력하는 화면">
 
 기획안에서 일부 항목을 다시 생성할 때, 수정 횟수가 한도를 넘거나 오류가 없는 이웃 항목까지 삭제되던 문제를 고쳤습니다. 원문 근거와 비교·요약을 보존하는 변경이 팀 저장소에 병합됐습니다. [구현 PR #251](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-2026/pull/251)
 
@@ -131,7 +137,7 @@ LG AX 해커톤 참가 · 미수상.
 
 ### [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md)
 
-지역 문제를 공공데이터로 분석하기 위해 팀에서 주제 후보와 이용 가능한 데이터를 검토했습니다. [창원시 공모 안내](https://www.mokpo.ac.kr/bbs/www/148/126802/download.do)
+누비자 대여 기록 441만여 건을 월별로 집계하자 7월 자료가 비어 있었습니다. 이용량이 적었던 달과 자료가 빠진 달을 구분해 계절별 비교가 가능한지 검토했습니다. [창원시 공모 안내](https://www.mokpo.ac.kr/bbs/www/148/126802/download.do)
 
 ## 개인 학습·실습
 
