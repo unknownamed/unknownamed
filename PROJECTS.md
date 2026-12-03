@@ -40,7 +40,7 @@
 
 <a id="사각사각"></a>
 
-### [사각사각](https://github.com/unknownamed/SoftwareEngineering_team15_project_-Smart-Edu-Platform#readme) · 학습 관리 플랫폼의 접근성·일정 개선
+### [사각사각](https://github.com/unknownamed/SoftwareEngineering_team15_project_-Smart-Edu-Platform/blob/main/README.md) · 학습 관리 플랫폼의 접근성·일정 개선
 
 [기존 접근성 설정 기록 화면](https://github.com/jeongiryang/SoftwareEngineering_team15_project_-Smart-Edu-Platform/blob/main/screenshots/accessibility-settings/20260603-020-accessibility-settings-screen.png)
 
@@ -52,7 +52,7 @@
 
 <a id="데이터-통신"></a>
 
-### [데이터 통신](https://github.com/unknownamed/Data_Communication#readme) · 분산 통신과 P2P 다운로드
+### [데이터 통신](https://github.com/unknownamed/Data_Communication/blob/main/README.md) · 분산 통신과 P2P 다운로드
 
 기본 브랜치의 분산 저장 과제에서는 네 작업자가 24개 작업을 처리하고, 중단된 작업을 다시 배정하는 과정을 확인할 수 있습니다.
 
@@ -60,13 +60,13 @@
 
 <a id="수업-오픈소스"></a>
 
-### [오픈소스 소프트웨어 실습](https://github.com/unknownamed/2025OSSW#readme)
+### [오픈소스 소프트웨어 실습](https://github.com/unknownamed/2025OSSW/blob/master/README.md)
 
 팀 저장소의 이슈를 포크에서 수정하고 PR을 통해 병합하는 협업 과정을 실습했습니다. [병합된 PR #4](https://github.com/Dicaf25/2025OSSW/pull/4)
 
 <a id="이미지-캡셔닝"></a>
 
-### [이미지 캡셔닝](https://github.com/unknownamed/ImageProcessing_Team7#readme)
+### [이미지 캡셔닝](https://github.com/unknownamed/ImageProcessing_Team7/blob/master/README.md)
 
 사진을 넣으면 모델이 영어로 한 문장을 만듭니다. 저는 문장 후보를 고르는 Beam Search와, 단어를 생성할 때 모델이 사진의 어디를 보았는지 표시하는 기능을 구현했습니다.
 
@@ -82,7 +82,7 @@
 
 ## 협업 프로젝트
 
-### [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam#readme) · 경남 무장애 여행 플래너
+### [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam/blob/main/README.md) · 경남 무장애 여행 플래너
 
 한국관광공사 관광데이터 활용 공모전 참가 · 미수상.
 
@@ -92,7 +92,7 @@
 
 [서비스 보기](https://wave-barrier-free-gyeongnam.vercel.app/) · [일정 화면](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/blob/main/docs/screenshots/wave-planner-itinerary-mobile.png) · [여행 도구 연결 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/742) · [시연 자료 PR](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/752)
 
-### [Living Visetos](https://github.com/unknownamed/living-visetos#readme) · 개인화 패턴 키오스크
+### [Living Visetos](https://github.com/unknownamed/living-visetos/blob/main/README.md) · 개인화 패턴 키오스크
 
 창원대 멋쟁이사자처럼 1기 활동으로 2026년 8월 25일 코엑스 마곡에서 열린 **멋쟁이사자처럼 대학 14기 중앙 해커톤**에 참가했습니다. 팀 빽빽한하마 · 미수상. [행사 안내](https://coexmagok.co.kr/exhibitions/멋쟁이사자처럼-대학-14기-중앙-해커톤/)
 
@@ -104,7 +104,7 @@
 
 [패턴 생성 코드](https://github.com/unknownamed/living-visetos/tree/HEAD/src/pattern) · [로컬 데모 실행 방법](https://github.com/unknownamed/living-visetos#실행)
 
-### [LG AX 해커톤](https://github.com/unknownamed/lg-ax-2026#readme) · 상품기획 에이전트
+### [LG AX 해커톤](https://github.com/unknownamed/lg-ax-2026/blob/main/README.md) · 상품기획 에이전트
 
 주방 가전 기획자가 고객 후기와 기존 제품 사양을 대조하고, 근거를 확인하며 개선안을 작성하는 도구입니다. 국립창원대 LG AX 해커톤에 참가했습니다(미수상).
 
@@ -112,7 +112,7 @@
 
 같은 대회의 하네스에는 CLI가 만든 표·이미지·HTML을 한 화면에서 보는 로컬 뷰어를 제안했습니다. 해당 PR은 병합 없이 종료됐습니다. [하네스 포크](https://github.com/unknownamed/lg-ax-harness) · [뷰어 제안 PR #7](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-harness/pull/7) · [팀 배포 패키지](https://github.com/unknownamed/lg-ax-agent)
 
-### [부스락 · BoothLock](https://github.com/unknownamed/boothlock-server#readme)
+### [부스락 · BoothLock](https://github.com/unknownamed/boothlock-server/blob/main/README.md)
 
 국립창원대학교 **W.C.C.(Wolf Campus Crew) 창업동아리**에서 만든 축제 부스용 QR 주문 서버입니다. 손님이 테이블의 QR로 주문하면 운영자가 주문과 입금을 확인하는 흐름을 설계했습니다. [학교 창업동아리 안내](https://mobileapp.changwon.ac.kr/board/detail.do?bno=4404&cateno=null&midx=57&pageIndex=1&postno=1416806)
 
@@ -135,13 +135,13 @@
 | C 프로그래밍 | [콘솔 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C) |
 | Git·오픈소스 | [Git 연습장](https://github.com/unknownamed/Git-GitHub-playground) · [명령어별 실습](https://github.com/unknownamed/Git-practice) · [Git·GitHub 참고서](https://github.com/unknownamed/Git-GitHub-Quick-Reference-Guide) · [오픈소스 소프트웨어 실습](https://github.com/unknownamed/2025opensrcsw) |
 
-### [C 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C#readme) · 콘솔 게임
+### [C 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C/blob/master/README.md) · 콘솔 게임
 
 **C · Windows 콘솔** — 게임 시작 → 이동·회전·즉시 낙하 → 종료 → 기록 조회. 원본 C 소스를 컴파일하고 실제 콘솔 출력과 키 입력을 GIF로 기록했습니다.
 
 [프로젝트·빌드 방법](https://github.com/unknownamed/Tetris-implemented-in-C) · [실행 환경](https://github.com/unknownamed/Tetris-implemented-in-C/blob/master/docs/demo-capture.md)
 
-### [Workout REST API](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot#readme) · 운동 기록 API
+### [Workout REST API](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot/blob/main/README.md) · 운동 기록 API
 
 **Java 17 · Spring Boot · H2** — 기록 생성(201) → 조회 → 수정 → 삭제(204). JAR를 빌드·실행한 뒤 받은 실제 HTTP 요청·응답을 화면에 담았습니다.
 
