@@ -4,7 +4,7 @@
 
 물류 배차 최적화, AI 에이전트, 지식그래프 챗봇처럼 문제를 정하고 실제로 동작하는 서비스로 만들어 왔습니다.
 
-[포트폴리오](https://unknownamed.github.io) · [이력서](https://unknownamed.github.io/resume.pdf) · [블로그](https://hdk20223149.tistory.com/) · ghkdeorua3461@gmail.com
+[포트폴리오](https://unknownamed.github.io) · [이력서](https://unknownamed.github.io/resume/) · [블로그](https://hdk20223149.tistory.com/) · ghkdeorua3461@gmail.com
 
 ## 대표 프로젝트
 
@@ -61,31 +61,6 @@ Python · Java · C · JavaScript · TypeScript · React · Node.js · Django ·
 | [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam/blob/main/README.md#wave--경남-무장애-여행-플래너) | 편의시설을 확인하고 경남 여행 일정을 짜는 무장애 여행 플래너. 관광데이터 활용 공모전 참가(미수상). |
 | [LG AX 상품기획](https://github.com/unknownamed/lg-ax-2026/blob/main/README.md#lg-ax--주방-가전-상품기획-에이전트) | 고객 후기와 제품 사양을 대조해 개선안을 만드는 도구. LG AX 해커톤 참가(미수상). |
 | [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 누비자 대여 기록을 월별로 집계하고, 계절별 비교에서 제외해야 할 자료 공백을 확인했습니다. |
-
-</details>
-
-<details>
-<summary><b>개인 프로젝트·해커톤 출품 (2026년 12월)</b></summary>
-
-| 프로젝트 | 한 줄 소개 |
-| --- | --- |
-| [ClauseGlass](https://github.com/unknownamed/clauseglass) | 공모전 규정을 원문 근거와 함께 읽어 주는 로컬 도구 · AI OpenBuild 2026 |
-| [Cuebench](https://github.com/unknownamed/cuebench) | 자막 읽기 속도와 겹치는 구간을 검사하는 WebVTT 타이밍 편집기 · GenHacks 2026 |
-| [Roomtone](https://github.com/unknownamed/roomtone-subtitle-desk) | 기존 자막 사이 빈 구간에 SRT 자막을 다시 배치하는 편집기 |
-| [날짜책갈피](https://github.com/unknownamed/date-bookmark-ko) | 한국어 공고의 일정을 원문과 대조해 달력으로 가져오는 도구 |
-| [Handin Check](https://github.com/unknownamed/handin-check) | 검토한 과제 파일과 실제로 낼 제출본을 대조하는 도구 |
-| [Hem Relay](https://github.com/unknownamed/hem-relay) | 옷 수선 접수와 브라우저에서 학습하는 설명 가능한 분류기 |
-| [Offcut Shelf](https://github.com/unknownamed/offcut-shelf) | 남은 판재 조각을 먼저 쓰도록 재단을 계획하는 도구 |
-| [Listen Fold](https://github.com/unknownamed/listen-fold) | k-medoids로 대표 오디오 구간을 고르는 로컬 도구 |
-| [Lot Window](https://github.com/unknownamed/lot-window) | InterSystems Supply Chain Orchestrator 기반 유통기한 우선 출고·보류 |
-| [Trace Ledger](https://github.com/unknownamed/qnx-trace-ledger) | QNX OS 8.0 프로세스 캡처 두 개를 비교하는 읽기 전용 도구 |
-| [Before the Fix](https://github.com/unknownamed/before-the-fix-ko) | 한국어 파이썬 디버깅 데이터셋과 짝지은 평가 · Adaption Dataset Challenge |
-| [Lemma Sieve](https://github.com/unknownamed/lemma-sieve) | 오픈웨이트 모델로 수학 증명을 제안·검증하고 확신이 없으면 답을 보류하는 도구 |
-| [Papyrus Surface Mend](https://github.com/unknownamed/papyrus-surface-mend) | 파피루스 3D 표면의 작은 틈을 메우고 두루마리 단위로 검증 |
-| [Under the Glaze](https://github.com/unknownamed/under-the-glaze) | 도자기 미로를 걷는 브라우저 게임 · GDDC Winter Game Jam |
-| [Borrowed Light](https://github.com/unknownamed/borrowed-light) | 공용 암실의 작업 시간을 나눠 쓰는 브라우저 퍼즐 게임 |
-| [Under the Top Sheet](https://github.com/unknownamed/under-the-top-sheet) | 페리 운항 마지막 밤을 배경으로 한 인터랙티브 픽션 |
-| [Remainder for Two Clocks](https://github.com/unknownamed/remainder-for-two-clocks) | 58초 추상 애니메이션 영화제 출품본 |
 
 </details>
 
