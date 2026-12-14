@@ -1,42 +1,90 @@
 # 황대겸
 
-국립창원대학교 컴퓨터공학과 3학년에 재학 중입니다. <sub>학번 20223149</sub>
+국립창원대학교 컴퓨터공학과 3학년에 재학 중입니다.
 
-[수상 프로젝트](#수상-프로젝트) · [수업 팀 프로젝트](#수업-팀-프로젝트) · [협업 프로젝트](#협업-프로젝트) · [개인 학습·실습](#개인-학습실습)
+## 대표 프로젝트
 
-## 수상 프로젝트
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/unknownamed/banipmatch-public">반입맞춤</a></h3>
+      <p><b>스마트물류 문제해결 경진대회 2등 · 창원특례시장상</b></p>
+      <a href="https://github.com/unknownamed/banipmatch-public"><img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/usage-flow.gif" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연" width="100%" /></a>
+      <p>부산항 신항의 반입 마감이 바뀌면 마감은 지키면서 기존 배차를 가장 적게 고치는 최적화 서비스. 최적화 엔진·통합·배포 담당.</p>
+      <p><sub>Python · FastAPI · OR-Tools CP-SAT · React</sub><br><a href="https://github.com/unknownamed/banipmatch-public">Code</a> · <a href="https://github.com/unknownamed/banipmatch-public/releases/download/competition-2026/banipmatch-presentation-demo.mp4">시연 영상</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/unknownamed/ongi">온기</a></h3>
+      <p><b>2026 영원톤 2등</b></p>
+      <a href="https://github.com/unknownamed/ongi"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/presentation/demo.gif" alt="온기에서 공감 답변을 읽고 행동 카드를 고르는 시연" width="100%" /></a>
+      <p>청소년이 고민을 한 문장으로 적으면 공감 답변과 오늘 해볼 행동 카드 세 장을 받는 웹 앱.</p>
+      <p><sub>JavaScript · HTML/CSS · Vercel</sub><br><a href="https://github.com/unknownamed/ongi">Code</a> · <a href="https://ongi-vercel.vercel.app">Demo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/unknownamed/vietnam-inspection-public">M&C 부품 외관 검사 도우미</a></h3>
+      <p><b>하노이 글로벌 산학 해커톤 3등 · FPT코리아상</b></p>
+      <a href="https://github.com/unknownamed/vietnam-inspection-public"><img src="https://raw.githubusercontent.com/unknownamed/vietnam-inspection-public/main/docs/demo/inspection-demo.gif" alt="검사 부위를 표시하고 판정 이유를 남기는 시연" width="100%" /></a>
+      <p>검수자가 사진에 표시한 부위와 판정 이유를 다국어 보고서 하나로 남기는 검사 도우미.</p>
+      <p><sub>Python · JavaScript</sub><br><a href="https://github.com/unknownamed/vietnam-inspection-public">Code</a> · <a href="https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4">시연 영상</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/unknownamed/cse-curriculum-chatbot">컴공 학사 길잡이</a></h3>
+      <p><b>연구실 과제</b></p>
+      <a href="https://github.com/unknownamed/cse-curriculum-chatbot"><img src="https://raw.githubusercontent.com/unknownamed/cse-curriculum-chatbot/main/docs/demo_v2.gif" alt="학사 질문에 지식그래프 근거와 함께 답하는 챗봇 시연" width="100%" /></a>
+      <p>창원대 컴퓨터공학과 교육과정을 지식그래프(Neo4j)로 옮겨, 로컬 LLM이 근거와 함께 학사 질문에 답하는 챗봇.</p>
+      <p><sub>Python · Neo4j · Qwen 로컬 LLM</sub><br><a href="https://github.com/unknownamed/cse-curriculum-chatbot">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-### [반입맞춤](https://github.com/unknownamed/banipmatch-public/blob/main/README.md#반입맞춤)
+## 기술 스택
 
-**스마트물류 문제해결 경진대회 2등 · 최우수상(창원특례시장상)**
+Python · Java · C · JavaScript · TypeScript · React · Node.js · Django · Spring Boot · MongoDB · MariaDB · Git
 
-부산항 신항에서 컨테이너 반입 마감이 바뀌면, 기존 배차를 최대한 유지하면서 새 일정을 찾는 최적화 엔진을 개발했습니다.
+## 그 밖의 프로젝트
 
-<img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/usage-flow.gif" width="600" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연">
+<details>
+<summary><b>협업 프로젝트</b></summary>
 
-[발표 시연 영상 · 56초](https://github.com/unknownamed/banipmatch-public/releases/download/competition-2026/banipmatch-presentation-demo.mp4)
+| 프로젝트 | 한 줄 소개 |
+| --- | --- |
+| [리빙 비세토스](https://github.com/unknownamed/living-visetos/blob/main/README.md#리빙-비세토스-living-visetos) | 관객의 색과 움직임을 가방 패턴으로 바꾸는 키오스크. 멋쟁이사자처럼 대학 중앙 해커톤 참가(미수상). |
+| [부스락](https://github.com/unknownamed/boothlock-server/blob/main/README.md#부스락--축제-부스-qr-주문) | 손님은 테이블 QR로 주문하고 운영진은 주문·입금·퇴실을 관리합니다. 국립창원대 W.C.C. 창업동아리 프로젝트입니다. |
+| [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam/blob/main/README.md#wave--경남-무장애-여행-플래너) | 편의시설을 확인하고 경남 여행 일정을 짜는 무장애 여행 플래너. 관광데이터 활용 공모전 참가(미수상). |
+| [LG AX 상품기획](https://github.com/unknownamed/lg-ax-2026/blob/main/README.md#lg-ax--주방-가전-상품기획-에이전트) | 고객 후기와 제품 사양을 대조해 개선안을 만드는 도구. LG AX 해커톤 참가(미수상). |
+| [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 누비자 대여 기록을 월별로 집계하고, 계절별 비교에서 제외해야 할 자료 공백을 확인했습니다. |
 
-### [온기](https://github.com/unknownamed/ongi/blob/main/README.md#온기)
+</details>
 
-**2026 영원톤 2등** · 창원대 멋쟁이사자처럼 1기
+<details>
+<summary><b>개인 프로젝트·해커톤 출품 (2026년 12월)</b></summary>
 
-고민을 한 문장으로 적으면 공감 답변과 행동 카드 세 장을 받습니다. 청소년이 오늘 해볼 일을 직접 고르는 웹 앱입니다.
+| 프로젝트 | 한 줄 소개 |
+| --- | --- |
+| [ClauseGlass](https://github.com/unknownamed/clauseglass) | 공모전 규정을 원문 근거와 함께 읽어 주는 로컬 도구 · AI OpenBuild 2026 |
+| [Cuebench](https://github.com/unknownamed/cuebench) | 자막 읽기 속도와 겹치는 구간을 검사하는 WebVTT 타이밍 편집기 · GenHacks 2026 |
+| [Roomtone](https://github.com/unknownamed/roomtone-subtitle-desk) | 기존 자막 사이 빈 구간에 SRT 자막을 다시 배치하는 편집기 |
+| [날짜책갈피](https://github.com/unknownamed/date-bookmark-ko) | 한국어 공고의 일정을 원문과 대조해 달력으로 가져오는 도구 |
+| [Handin Check](https://github.com/unknownamed/handin-check) | 검토한 과제 파일과 실제로 낼 제출본을 대조하는 도구 |
+| [Hem Relay](https://github.com/unknownamed/hem-relay) | 옷 수선 접수와 브라우저에서 학습하는 설명 가능한 분류기 |
+| [Offcut Shelf](https://github.com/unknownamed/offcut-shelf) | 남은 판재 조각을 먼저 쓰도록 재단을 계획하는 도구 |
+| [Listen Fold](https://github.com/unknownamed/listen-fold) | k-medoids로 대표 오디오 구간을 고르는 로컬 도구 |
+| [Lot Window](https://github.com/unknownamed/lot-window) | InterSystems Supply Chain Orchestrator 기반 유통기한 우선 출고·보류 |
+| [Trace Ledger](https://github.com/unknownamed/qnx-trace-ledger) | QNX OS 8.0 프로세스 캡처 두 개를 비교하는 읽기 전용 도구 |
+| [Before the Fix](https://github.com/unknownamed/before-the-fix-ko) | 한국어 파이썬 디버깅 데이터셋과 짝지은 평가 · Adaption Dataset Challenge |
+| [Lemma Sieve](https://github.com/unknownamed/lemma-sieve) | 오픈웨이트 모델로 수학 증명을 제안·검증하고 확신이 없으면 답을 보류하는 도구 |
+| [Papyrus Surface Mend](https://github.com/unknownamed/papyrus-surface-mend) | 파피루스 3D 표면의 작은 틈을 메우고 두루마리 단위로 검증 |
+| [Under the Glaze](https://github.com/unknownamed/under-the-glaze) | 도자기 미로를 걷는 브라우저 게임 · GDDC Winter Game Jam |
+| [Borrowed Light](https://github.com/unknownamed/borrowed-light) | 공용 암실의 작업 시간을 나눠 쓰는 브라우저 퍼즐 게임 |
+| [Under the Top Sheet](https://github.com/unknownamed/under-the-top-sheet) | 페리 운항 마지막 밤을 배경으로 한 인터랙티브 픽션 |
+| [Remainder for Two Clocks](https://github.com/unknownamed/remainder-for-two-clocks) | 58초 추상 애니메이션 영화제 출품본 |
 
-<img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/presentation/demo.gif" width="600" alt="온기에서 공감 답변을 읽고 행동 카드를 고르는 실제 시연">
+</details>
 
-[서비스 체험](https://ongi-vercel.vercel.app) · [대회 소개와 일정](docs/competition/yeongwonthon-event.png)
-
-### [M&C 부품 외관 검사 도우미](https://github.com/unknownamed/vietnam-inspection-public/blob/main/README.md#mc-부품-외관-검사-도우미)
-
-**하노이 글로벌 산학 해커톤 3등 · 최우수상(FPT코리아상)**
-
-검수자가 사진에서 표시한 부위와 판정 이유를 한 보고서에 남깁니다. 검사 부위의 좌표를 복원하고 저장된 결과를 다시 여는 코드를 구현했습니다.
-
-<a href="https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4"><img src="https://raw.githubusercontent.com/unknownamed/vietnam-inspection-public/main/docs/demo/inspection-demo.gif" width="600" alt="한국어 시연 영상 중 검사 부위를 검토하는 장면"></a>
-
-[한국어 시연 영상](https://github.com/unknownamed/vietnam-inspection-public/blob/main/docs/demo/inspection-ko.mp4) · [내가 구현한 검사 코드](https://github.com/unknownamed/vietnam-inspection-public/blob/main/archive/harness/README.md)
-
-## 수업 팀 프로젝트
+<details>
+<summary><b>수업 팀 프로젝트</b></summary>
 
 | 프로젝트 | 한 줄 소개 |
 | --- | --- |
@@ -48,17 +96,10 @@
 | [Diablo](https://github.com/unknownamed/diablo/blob/main/README.md#diablo--창원을-배경으로-한-텍스트-rpg) | 직업을 골라 퀘스트와 전투를 진행하는 C 텍스트 RPG. 입력과 퀘스트 처리를 개선했습니다. |
 | [Makepic](https://github.com/unknownamed/makepic/blob/main/README.md#makepic--터미널-문자-그림판) | 키보드로 문자를 찍어 그림을 그리고, 좌표와 문자를 파일로 저장하는 터미널 그림판입니다. |
 
-## 협업 프로젝트
+</details>
 
-| 프로젝트 | 한 줄 소개 |
-| --- | --- |
-| [리빙 비세토스](https://github.com/unknownamed/living-visetos/blob/main/README.md#리빙-비세토스-living-visetos) | 관객의 색과 움직임을 가방 패턴으로 바꾸는 키오스크. 멋쟁이사자처럼 대학 중앙 해커톤 참가(미수상). |
-| [부스락](https://github.com/unknownamed/boothlock-server/blob/main/README.md#부스락--축제-부스-qr-주문) | 손님은 테이블 QR로 주문하고 운영진은 주문·입금·퇴실을 관리합니다. 국립창원대 W.C.C. 창업동아리 프로젝트입니다. |
-| [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam/blob/main/README.md#wave--경남-무장애-여행-플래너) | 편의시설을 확인하고 경남 여행 일정을 짜는 무장애 여행 플래너. 관광데이터 활용 공모전 참가(미수상). |
-| [LG AX 상품기획](https://github.com/unknownamed/lg-ax-2026/blob/main/README.md#lg-ax--주방-가전-상품기획-에이전트) | 고객 후기와 제품 사양을 대조해 개선안을 만드는 도구. LG AX 해커톤 참가(미수상). |
-| [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 누비자 대여 기록을 월별로 집계하고, 계절별 비교에서 제외해야 할 자료 공백을 확인했습니다. |
-
-## 개인 학습·실습
+<details>
+<summary><b>개인 학습·실습</b></summary>
 
 | 프로젝트 | 한 줄 소개 |
 | --- | --- |
@@ -77,4 +118,6 @@
 | [Git·GitHub 참고서](https://github.com/unknownamed/Git-GitHub-Quick-Reference-Guide/blob/main/README.md#gitgithub-명령-참고서) | 복제부터 포크와 Pull Request까지 협업할 때 쓰는 명령과 절차를 정리했습니다. |
 | [오픈소스 폴더 구성 실습](https://github.com/unknownamed/2025opensrcsw/blob/main/README.md#오픈소스-소프트웨어-실습) | 소스·문서·테스트 파일을 나누어 배치하고 Git으로 변경 이력을 확인합니다. |
 
-[프로젝트별 시연과 기여 기록](PROJECTS.md) · [대회 안내와 학교 기사](docs/competition/README.md)
+</details>
+
+<p align="center"><sub><a href="PROJECTS.md">프로젝트별 시연과 기여 기록</a> · <a href="docs/competition/README.md">대회 안내와 학교 기사</a></sub></p>
