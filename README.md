@@ -72,7 +72,7 @@ Python · Java · C · JavaScript · TypeScript · React · Node.js · Django ·
 | [사각사각](https://github.com/unknownamed/SoftwareEngineering_team15_project_-Smart-Edu-Platform/blob/main/README.md#사각사각) | 학습 계획과 복습을 돕는 앱. 고대비·음성 입력과 일정별 복습 알림을 개선했습니다. |
 | [이미지 캡셔닝](https://github.com/unknownamed/ImageProcessing_Team7/blob/master/README.md#이미지-캡셔닝--사진-한-장을-영어-문장으로) | 사진을 영어 문장으로 설명하고, 각 단어를 고를 때 모델이 본 영역을 표시합니다. |
 | [데이터 통신](https://github.com/unknownamed/Data_Communication/blob/main/README.md#데이터-통신--분산-작업과-p2p-다운로드) | 분산 저장, 좌석 예매, P2P 파일 공유 등 네트워크 시스템을 다룬 여섯 과제입니다. |
-| [오픈소스 협업 실습](https://github.com/unknownamed/2025OSSW/blob/master/README.md#오픈소스-소프트웨어--이슈에서-병합까지) | 팀원의 이슈를 받아 프로그램의 제목 출력과 줄거리를 수정하고 PR로 병합했습니다. |
+| [오픈소스 소프트웨어 수업](https://github.com/unknownamed/2025OSSW/blob/master/README.md#오픈소스-소프트웨어--이슈에서-병합까지) | 팀원의 이슈를 받아 수정하고 PR로 병합했습니다. [개인 실습 저장소](https://github.com/unknownamed/2025opensrcsw/blob/main/README.md#오픈소스-소프트웨어-실습)에서는 폴더 구성과 이슈·브랜치·PR 흐름을 연습했습니다. |
 | [Nuguri](https://github.com/unknownamed/nuguri/blob/main/README.md#nuguri--터미널에서-달리는-너구리) | 발판을 뛰어 코인을 모으는 C 게임. 점프 중 충돌과 화면 출력 문제를 고쳤습니다. |
 | [Diablo](https://github.com/unknownamed/diablo/blob/main/README.md#diablo--창원을-배경으로-한-텍스트-rpg) | 직업을 골라 퀘스트와 전투를 진행하는 C 텍스트 RPG. 입력과 퀘스트 처리를 개선했습니다. |
 | [Makepic](https://github.com/unknownamed/makepic/blob/main/README.md#makepic--터미널-문자-그림판) | 키보드로 문자를 찍어 그림을 그리고, 좌표와 문자를 파일로 저장하는 터미널 그림판입니다. |
@@ -85,8 +85,7 @@ Python · Java · C · JavaScript · TypeScript · React · Node.js · Django ·
 | 프로젝트 | 한 줄 소개 |
 | --- | --- |
 | [Django 블로그](https://github.com/unknownamed/Django-Girls-tutorial-follow/blob/main/README.md#django-블로그) | 글을 작성·수정하고 목록과 상세 화면에서 읽는 웹 블로그입니다. |
-| [Django REST API](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework/blob/main/README.md#django-블로그-rest-api) | 블로그 게시글을 JSON으로 조회·수정하도록 직렬화와 인증을 적용했습니다. |
-| [Django ViewSet](https://github.com/unknownamed/Django-REST-Framework-Refactoring/blob/main/README.md#django-rest-api-리팩터링) | 같은 게시글 API를 ViewSet과 Router로 재구성하고 요청별 동작을 비교했습니다. |
+| [Django REST API](https://github.com/unknownamed/Simplifying-code-with-Django-REST-Framework/blob/main/README.md#django-블로그-rest-api) | 블로그 게시글을 JSON으로 조회·수정하도록 직렬화와 인증을 적용하고, 같은 API를 [ViewSet과 Router로 다시 구성](https://github.com/unknownamed/Django-REST-Framework-Refactoring/blob/main/README.md#django-rest-api-리팩터링)했습니다. |
 | [Focus Todos](https://github.com/unknownamed/Full-stack-CRUD-App-Deployment/blob/main/README.md#focus-todos) | 할 일을 추가하고 완료 처리하거나 삭제하는 풀스택 웹 앱입니다. |
 | [Spring 운동 기록 API](https://github.com/unknownamed/Implementing-a-simple-REST-API-with-Spring-Boot/blob/main/README.md#운동-기록-rest-api) | 운동 기록을 생성·조회·수정·삭제하는 Spring Boot API입니다. |
 | [REST 설계 노트](https://github.com/unknownamed/Understanding-REST-API/blob/master/README.md#rest-api-학습-노트) | HTTP 자원·메서드·상태 코드를 기준으로 API를 설계하는 방법을 정리했습니다. |
@@ -94,10 +93,7 @@ Python · Java · C · JavaScript · TypeScript · React · Node.js · Django ·
 | [MariaDB SQL 실습](https://github.com/unknownamed/SQL-Exercise-Report/blob/main/README.md#sql-실습-보고서) | 수강신청 데이터를 조인하고 과목별 신청 인원을 집계합니다. |
 | [TCP·UDP 통신 실험](https://github.com/unknownamed/Basic-TCP-and-UDP-Implementation/blob/master/README.md#tcpudp-에코-통신과-전송-속도-실험) | 에코 서버와 클라이언트를 만들고 지연·손실 조건에서 전송 속도를 비교했습니다. |
 | [C 테트리스](https://github.com/unknownamed/Tetris-implemented-in-C/blob/master/README.md#c-콘솔-테트리스) | 콘솔에서 블록을 회전·낙하시키고 줄 삭제와 게임 기록을 처리합니다. |
-| [Git 연습장](https://github.com/unknownamed/Git-GitHub-playground/blob/master/README.md#gitgithub-연습장) | 텍스트 파일의 변경을 커밋하고 이력을 따라가는 기초 실습입니다. |
-| [Git 명령 실습](https://github.com/unknownamed/Git-practice/blob/master/README.md#git-명령-실습) | 변경을 스테이징하고 커밋하는 과정을 명령별 사례로 정리했습니다. |
-| [Git·GitHub 참고서](https://github.com/unknownamed/Git-GitHub-Quick-Reference-Guide/blob/main/README.md#gitgithub-명령-참고서) | 복제부터 포크와 Pull Request까지 협업할 때 쓰는 명령과 절차를 정리했습니다. |
-| [오픈소스 폴더 구성 실습](https://github.com/unknownamed/2025opensrcsw/blob/main/README.md#오픈소스-소프트웨어-실습) | 소스·문서·테스트 파일을 나누어 배치하고 Git으로 변경 이력을 확인합니다. |
+| [Git·GitHub 실습](https://github.com/unknownamed/Git-GitHub-Quick-Reference-Guide/blob/main/README.md#gitgithub-명령-참고서) | 복제부터 포크와 Pull Request까지 쓰는 명령과 절차를 정리했습니다. [명령 실습](https://github.com/unknownamed/Git-practice/blob/master/README.md#git-명령-실습)과 [커밋 이력 연습장](https://github.com/unknownamed/Git-GitHub-playground/blob/master/README.md#gitgithub-연습장)을 함께 두었습니다. |
 
 </details>
 
