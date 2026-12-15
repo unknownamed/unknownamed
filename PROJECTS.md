@@ -10,7 +10,7 @@
 
 컨테이너 반입 마감이 바뀌면 기존 배차와 조정안을 비교합니다. 담당자가 변경을 확정하면 일정이 바뀐 기사에게만 알립니다.
 
-<a href="https://github.com/unknownamed/banipmatch-public/releases/download/competition-2026/banipmatch-presentation-demo.mp4"><img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/usage-flow.gif" width="720" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연"></a>
+<a href="https://cdn.jsdelivr.net/gh/unknownamed/banipmatch-public@fa388cf78cae348b458d1e3d43c75812d39c941f/docs/readme/demo.mp4"><img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/demo.gif" width="720" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연"></a>
 
 [발표 시연 영상 · 56초](https://github.com/unknownamed/banipmatch-public/releases/download/competition-2026/banipmatch-presentation-demo.mp4) · [실험 결과](https://github.com/unknownamed/banipmatch-public/blob/main/docs/evaluation.md)
 
@@ -20,7 +20,7 @@
 
 청소년이 고민을 한 문장으로 적거나 주제를 고르면 공감 답변과 행동 카드를 받습니다. 어떤 행동을 해볼지, 기록으로 남길지는 사용자가 고릅니다.
 
-<a href="https://github.com/unknownamed/ongi/blob/main/docs/presentation/demo.gif"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/presentation/demo.gif" width="720" alt="온기에서 공감 답변을 읽고 행동 카드를 고르는 실제 시연"></a>
+<a href="https://cdn.jsdelivr.net/gh/unknownamed/ongi@5cf60ae56948931d0a192dc6d600ea8d5cb3b053/docs/demo/playback.mp4"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/demo/demo.gif" width="720" alt="온기에서 고민을 적고 대화한 뒤 행동카드를 골라 기록하는 시연"></a>
 
 [서비스 체험](https://ongi-vercel.vercel.app) · [화면 시연](https://github.com/unknownamed/ongi#화면-시연) · [대회 소개와 일정](docs/competition/yeongwonthon-event.png)
 
