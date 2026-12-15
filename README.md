@@ -4,7 +4,7 @@
 
 물류 배차 최적화, AI 에이전트, 지식그래프 챗봇처럼 문제를 정하고 실제로 동작하는 서비스로 만들어 왔습니다.
 
-[포트폴리오](https://unknownamed.github.io) · [이력서](https://unknownamed.github.io/resume/) · [블로그](https://hdk20223149.tistory.com/) · ghkdeorua3461@gmail.com
+[포트폴리오](https://unknownamed.github.io) · [이력서](https://unknownamed.github.io/resume/) · ghkdeorua3461@gmail.com
 
 ## 대표 프로젝트
 
