@@ -20,7 +20,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/unknownamed/ongi">온기</a></h3>
-      <p><b>2026 영원톤 2등</b></p>
+      <p><b>2026 영원톤 최우수상</b></p>
       <a href="https://github.com/unknownamed/ongi"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/presentation/demo.gif" alt="온기에서 공감 답변을 읽고 행동 카드를 고르는 시연" width="100%" /></a>
       <p>청소년이 고민을 한 문장으로 적으면 공감 답변과 오늘 해볼 행동 카드 세 장을 받는 웹 앱.</p>
       <p><sub>JavaScript · HTML/CSS · Vercel</sub><br><a href="https://github.com/unknownamed/ongi">Code</a> · <a href="https://ongi-vercel.vercel.app">Demo</a> · <a href="https://unknownamed.github.io/#v1">시연 영상</a></p>
