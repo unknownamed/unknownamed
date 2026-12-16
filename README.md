@@ -36,7 +36,7 @@
       <p><sub>Python · JavaScript</sub><br><a href="https://github.com/unknownamed/vietnam-inspection-public">Code</a> · <a href="https://unknownamed.github.io/#v2">시연 영상</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/unknownamed/cse-curriculum-chatbot">컴공 학사 길잡이</a></h3>
+      <h3><a href="https://github.com/unknownamed/cse-curriculum-chatbot">온톨로지 지식그래프 기반 학사 질의응답 챗봇</a></h3>
       <p><b>연구실 과제</b></p>
       <a href="https://github.com/unknownamed/cse-curriculum-chatbot"><img src="https://raw.githubusercontent.com/unknownamed/cse-curriculum-chatbot/main/docs/demo_v3.gif" alt="학사 질문에 지식그래프 근거와 함께 답하는 챗봇 시연" width="100%" /></a>
       <p>창원대 컴퓨터공학과 교육과정을 지식그래프(Neo4j)로 옮겨, 로컬 LLM이 근거와 함께 학사 질문에 답하는 챗봇.</p>
