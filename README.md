@@ -8,42 +8,53 @@
 
 ## 대표 프로젝트
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/unknownamed/banipmatch-public">반입맞춤</a></h3>
-      <p><b>2026 스마트물류 문제해결 경진대회 최우수상(2등) · 창원특례시장상</b></p>
-      <a href="https://github.com/unknownamed/banipmatch-public"><img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/demo.gif" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연" width="100%" /></a>
-      <p>부산항 신항의 반입 마감이 바뀌면 마감은 지키면서 기존 배차를 가장 적게 고치는 최적화 서비스.</p>
-      <p><sub>맡은 일: 팀장, 최적화 엔진(OR-Tools CP-SAT)·통합·서버 배포</sub></p>
-      <p><sub>Python · FastAPI · OR-Tools CP-SAT · React</sub><br><a href="https://github.com/unknownamed/banipmatch-public">Code</a> · <a href="https://unknownamed.github.io/#v0">시연 영상</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/unknownamed/ongi">온기</a></h3>
-      <p><b>2026 영원톤(대학 연합 해커톤) 최우수상</b></p>
-      <a href="https://github.com/unknownamed/ongi"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/demo/demo.gif" alt="온기에서 고민을 적고 대화한 뒤 행동카드를 골라 기록하는 시연" width="100%" /></a>
-      <p>청소년이 고민을 한 문장으로 적으면 공감 답변과 오늘 해볼 행동 카드 세 장을 받는 웹 앱.</p>
-      <p><sub>JavaScript · HTML/CSS · Vercel</sub><br><a href="https://github.com/unknownamed/ongi">Code</a> · <a href="https://ongi-vercel.vercel.app">Demo</a> · <a href="https://unknownamed.github.io/#v1">시연 영상</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/unknownamed/vietnam-inspection-public">M&C 부품 외관 검사 도우미</a></h3>
-      <p><b>SW-DNA² 글로벌 산학해커톤(하노이) 최우수상(3등) · FPT코리아 사장상</b></p>
-      <a href="https://github.com/unknownamed/vietnam-inspection-public"><img src="https://raw.githubusercontent.com/unknownamed/vietnam-inspection-public/main/docs/demo/inspection-demo.gif" alt="검사 부위를 표시하고 판정 이유를 남기는 시연" width="100%" /></a>
-      <p>검수자가 사진에 표시한 부위와 판정 이유를 다국어 보고서 하나로 남기는 검사 도우미.</p>
-      <p><sub>맡은 일: 검사 부위 좌표 복원, 저장된 결과를 다시 여는 기능</sub></p>
-      <p><sub>Python · JavaScript</sub><br><a href="https://github.com/unknownamed/vietnam-inspection-public">Code</a> · <a href="https://unknownamed.github.io/#v2">시연 영상</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/unknownamed/cse-curriculum-chatbot">온톨로지 지식그래프 기반 학사 질의응답 챗봇</a></h3>
-      <p><b>연구실 과제</b></p>
-      <a href="https://github.com/unknownamed/cse-curriculum-chatbot"><img src="https://raw.githubusercontent.com/unknownamed/cse-curriculum-chatbot/main/docs/demo_v3.gif" alt="학사 질문에 지식그래프 근거와 함께 답하는 챗봇 시연" width="100%" /></a>
-      <p>창원대 컴퓨터공학과 교육과정을 지식그래프(Neo4j)로 옮겨, 로컬 LLM이 근거와 함께 학사 질문에 답하는 챗봇.</p>
-      <p><sub>Python · Neo4j · Qwen 로컬 LLM</sub><br><a href="https://github.com/unknownamed/cse-curriculum-chatbot">Code</a> · <a href="https://unknownamed.github.io/#v3">시연 영상</a></p>
-    </td>
-  </tr>
-</table>
+### [반입맞춤](https://github.com/unknownamed/banipmatch-public)
+
+**2026 스마트물류 문제해결 경진대회 최우수상(2등) · 창원특례시장상**
+
+<a href="https://github.com/unknownamed/banipmatch-public"><img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/demo.gif" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연" width="520" /></a>
+
+부산항 신항의 반입 마감이 바뀌면 마감은 지키면서 기존 배차를 가장 적게 고치는 최적화 서비스.
+
+<sub>맡은 일: 팀장, 최적화 엔진(OR-Tools CP-SAT)·통합·서버 배포</sub>
+
+<sub>Python · FastAPI · OR-Tools CP-SAT · React</sub>  
+<a href="https://github.com/unknownamed/banipmatch-public">Code</a> · <a href="https://unknownamed.github.io/#v0">시연 영상</a>
+
+### [온기](https://github.com/unknownamed/ongi)
+
+**2026 영원톤(대학 연합 해커톤) 최우수상**
+
+<a href="https://github.com/unknownamed/ongi"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/demo/demo.gif" alt="온기에서 고민을 적고 대화한 뒤 행동카드를 골라 기록하는 시연" width="520" /></a>
+
+청소년이 고민을 한 문장으로 적으면 공감 답변과 오늘 해볼 행동 카드 세 장을 받는 웹 앱.
+
+<sub>JavaScript · HTML/CSS · Vercel</sub>  
+<a href="https://github.com/unknownamed/ongi">Code</a> · <a href="https://ongi-vercel.vercel.app">Demo</a> · <a href="https://unknownamed.github.io/#v1">시연 영상</a>
+
+### [M&C 부품 외관 검사 도우미](https://github.com/unknownamed/vietnam-inspection-public)
+
+**SW-DNA² 글로벌 산학해커톤(하노이) 최우수상(3등) · FPT코리아 사장상**
+
+<a href="https://github.com/unknownamed/vietnam-inspection-public"><img src="https://raw.githubusercontent.com/unknownamed/vietnam-inspection-public/main/docs/demo/inspection-demo.gif" alt="검사 부위를 표시하고 판정 이유를 남기는 시연" width="520" /></a>
+
+검수자가 사진에 표시한 부위와 판정 이유를 다국어 보고서 하나로 남기는 검사 도우미.
+
+<sub>맡은 일: 검사 부위 좌표 복원, 저장된 결과를 다시 여는 기능</sub>
+
+<sub>Python · JavaScript</sub>  
+<a href="https://github.com/unknownamed/vietnam-inspection-public">Code</a> · <a href="https://unknownamed.github.io/#v2">시연 영상</a>
+
+### [온톨로지 지식그래프 기반 학사 질의응답 챗봇](https://github.com/unknownamed/cse-curriculum-chatbot)
+
+**연구실 과제**
+
+<a href="https://github.com/unknownamed/cse-curriculum-chatbot"><img src="https://raw.githubusercontent.com/unknownamed/cse-curriculum-chatbot/main/docs/demo_v3.gif" alt="학사 질문에 지식그래프 근거와 함께 답하는 챗봇 시연" width="520" /></a>
+
+창원대 컴퓨터공학과 교육과정을 지식그래프(Neo4j)로 옮겨, 로컬 LLM이 근거와 함께 학사 질문에 답하는 챗봇.
+
+<sub>Python · Neo4j · Qwen 로컬 LLM</sub>  
+<a href="https://github.com/unknownamed/cse-curriculum-chatbot">Code</a> · <a href="https://unknownamed.github.io/#v3">시연 영상</a>
 
 ## 기술 스택
 
