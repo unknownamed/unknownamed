@@ -121,7 +121,7 @@
 
 [계정·부스 도메인 PR](https://github.com/hong0527/boothlock-server/pull/1) · [부스 설정 API PR](https://github.com/hong0527/boothlock-server/pull/6)
 
-### [2026 창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md)
+### [2026 창원시 AI·데이터 활용 공모전](https://github.com/unknownamed/changwon-ai-data-public/blob/main/README.md)
 
 누비자 대여 기록 441만여 건을 월별로 집계하자 7월 자료가 비어 있었습니다. 이용량이 적었던 달과 자료가 빠진 달을 구분해 계절별 비교가 가능한지 검토했습니다. [공모 공고 (창원특례시)](https://www.changwon.go.kr/cwportal/10311/13851/13863.web?amode=view&ctIdx=224)
 

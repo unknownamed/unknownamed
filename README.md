@@ -71,7 +71,7 @@ Python · Java · C · JavaScript · TypeScript · React · Node.js · Django ·
 | [부스락](https://github.com/unknownamed/boothlock-server/blob/main/README.md) | 손님은 테이블 QR로 주문하고 운영진은 주문·입금·퇴실을 관리합니다. 멋쟁이사자처럼 국립창원대 팀이 W.C.C. 창업동아리로 진행한 프로젝트입니다. |
 | [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam/blob/main/README.md) | 편의시설을 확인하고 경남 여행 일정을 짜는 무장애 여행 플래너. 2026 관광데이터 활용 공모전 참가(미수상). |
 | [LG AX 상품기획](https://github.com/unknownamed/lg-ax-2026/blob/main/README.md) | 고객 후기와 제품 사양을 대조해 개선안을 만드는 도구. LG전자와 함께하는 국립창원대 AX 해커톤 참가(미수상). |
-| [2026 창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 누비자 대여 기록을 월별로 집계하고, 계절별 비교에서 제외해야 할 자료 공백을 확인했습니다. |
+| [2026 창원시 AI·데이터 활용 공모전](https://github.com/unknownamed/changwon-ai-data-public/blob/main/README.md) | 누비자 대여 기록을 월별로 집계하고, 계절별 비교에서 제외해야 할 자료 공백을 확인했습니다. |
 
 </details>
 
