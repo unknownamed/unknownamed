@@ -3,8 +3,8 @@
 | 대회 | 저장한 화면 | 원문 |
 | --- | --- | --- |
 | 영원톤 2026 | [공식 대회 소개와 행사 안내](yeongwonthon-event.png) | [행사 페이지](https://luma.com/xcqt808i) |
-| 스마트물류 경진대회 | [학교 기사 제목](banip.png) | [국립창원대 수상 기사](https://www.changwon.ac.kr/ce/na/ntt/selectNttInfo.do?nttSn=1446974&mi=6636) |
-| 하노이 글로벌 산학 해커톤 | [학교 기사 제목](hanoi.png) | [국립창원대 행사 기사](https://www.changwon.ac.kr/portal/na/ntt/selectNttInfo.do?mi=13606&nttSn=1437157) |
+| 2026 스마트물류 문제해결 경진대회 | [학교 기사 제목](banip.png) | [국립창원대 수상 기사](https://www.changwon.ac.kr/ce/na/ntt/selectNttInfo.do?nttSn=1446974&mi=6636) |
+| SW-DNA² 글로벌 산학해커톤 (하노이) | [학교 기사 제목](hanoi.png) | [국립창원대 행사 기사](https://www.changwon.ac.kr/portal/na/ntt/selectNttInfo.do?mi=13606&nttSn=1437157) |
 
 ## 영원톤 2026
 
