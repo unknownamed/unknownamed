@@ -29,7 +29,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/unknownamed/vietnam-inspection-public">M&C 부품 외관 검사 도우미</a></h3>
-      <p><b>하노이 글로벌 산학 해커톤 최우수상(3등) · FPT코리아 사장상</b></p>
+      <p><b>SW-DNA² 글로벌 산학해커톤(하노이) 최우수상(3등) · FPT코리아 사장상</b></p>
       <a href="https://github.com/unknownamed/vietnam-inspection-public"><img src="https://raw.githubusercontent.com/unknownamed/vietnam-inspection-public/main/docs/demo/inspection-demo.gif" alt="검사 부위를 표시하고 판정 이유를 남기는 시연" width="100%" /></a>
       <p>검수자가 사진에 표시한 부위와 판정 이유를 다국어 보고서 하나로 남기는 검사 도우미.</p>
       <p><sub>맡은 일: 검사 부위 좌표 복원, 저장된 결과를 다시 여는 기능</sub></p>
@@ -58,8 +58,8 @@ Python · Java · C · JavaScript · TypeScript · React · Node.js · Django ·
 | --- | --- |
 | [리빙 비세토스](https://github.com/unknownamed/living-visetos/blob/main/README.md) | 관객의 색과 움직임을 가방 패턴으로 바꾸는 키오스크. 멋쟁이사자처럼 대학 중앙 해커톤 참가(미수상). |
 | [부스락](https://github.com/unknownamed/boothlock-server/blob/main/README.md) | 손님은 테이블 QR로 주문하고 운영진은 주문·입금·퇴실을 관리합니다. 멋쟁이사자처럼 국립창원대 팀이 W.C.C. 창업동아리로 진행한 프로젝트입니다. |
-| [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam/blob/main/README.md) | 편의시설을 확인하고 경남 여행 일정을 짜는 무장애 여행 플래너. 관광데이터 활용 공모전 참가(미수상). |
-| [LG AX 상품기획](https://github.com/unknownamed/lg-ax-2026/blob/main/README.md) | 고객 후기와 제품 사양을 대조해 개선안을 만드는 도구. LG AX 해커톤 참가(미수상). |
+| [W.A.V.E](https://github.com/unknownamed/wave-barrier-free-gyeongnam/blob/main/README.md) | 편의시설을 확인하고 경남 여행 일정을 짜는 무장애 여행 플래너. 2026 관광데이터 활용 공모전 참가(미수상). |
+| [LG AX 상품기획](https://github.com/unknownamed/lg-ax-2026/blob/main/README.md) | 고객 후기와 제품 사양을 대조해 개선안을 만드는 도구. LG전자와 함께하는 국립창원대 AX 해커톤 참가(미수상). |
 | [창원시 AI·데이터 활용 공모전](docs/competition/changwon-ai-data.md) | 누비자 대여 기록을 월별로 집계하고, 계절별 비교에서 제외해야 할 자료 공백을 확인했습니다. |
 
 </details>
