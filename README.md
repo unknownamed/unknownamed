@@ -12,7 +12,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/unknownamed/banipmatch-public">반입맞춤</a></h3>
-      <p><b>스마트물류 문제해결 경진대회 최우수상(2등) · 창원특례시장상</b></p>
+      <p><b>2026 스마트물류 문제해결 경진대회 최우수상(2등) · 창원특례시장상</b></p>
       <a href="https://github.com/unknownamed/banipmatch-public"><img src="https://raw.githubusercontent.com/unknownamed/banipmatch-public/main/docs/readme/demo.gif" alt="반입 마감 변경 확인에서 배차 조정과 기사 응답까지 이어지는 시연" width="100%" /></a>
       <p>부산항 신항의 반입 마감이 바뀌면 마감은 지키면서 기존 배차를 가장 적게 고치는 최적화 서비스.</p>
       <p><sub>맡은 일: 팀장, 최적화 엔진(OR-Tools CP-SAT)·통합·서버 배포</sub></p>
@@ -20,7 +20,7 @@
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/unknownamed/ongi">온기</a></h3>
-      <p><b>2026 영원톤 최우수상</b></p>
+      <p><b>2026 영원톤(대학 연합 해커톤) 최우수상</b></p>
       <a href="https://github.com/unknownamed/ongi"><img src="https://raw.githubusercontent.com/unknownamed/ongi/main/docs/demo/demo.gif" alt="온기에서 고민을 적고 대화한 뒤 행동카드를 골라 기록하는 시연" width="100%" /></a>
       <p>청소년이 고민을 한 문장으로 적으면 공감 답변과 오늘 해볼 행동 카드 세 장을 받는 웹 앱.</p>
       <p><sub>JavaScript · HTML/CSS · Vercel</sub><br><a href="https://github.com/unknownamed/ongi">Code</a> · <a href="https://ongi-vercel.vercel.app">Demo</a> · <a href="https://unknownamed.github.io/#v1">시연 영상</a></p>
