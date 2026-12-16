@@ -29,7 +29,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/unknownamed/vietnam-inspection-public">M&C 부품 외관 검사 도우미</a></h3>
-      <p><b>하노이 글로벌 산학 해커톤 최우수상(3등) · FPT코리아상</b></p>
+      <p><b>하노이 글로벌 산학 해커톤 최우수상(3등) · FPT코리아 사장상</b></p>
       <a href="https://github.com/unknownamed/vietnam-inspection-public"><img src="https://raw.githubusercontent.com/unknownamed/vietnam-inspection-public/main/docs/demo/inspection-demo.gif" alt="검사 부위를 표시하고 판정 이유를 남기는 시연" width="100%" /></a>
       <p>검수자가 사진에 표시한 부위와 판정 이유를 다국어 보고서 하나로 남기는 검사 도우미.</p>
       <p><sub>맡은 일: 검사 부위 좌표 복원, 저장된 결과를 다시 여는 기능</sub></p>
