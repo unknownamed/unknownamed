@@ -28,11 +28,11 @@
 
 ## 사진과 캡션 출처
 
-사진은 COCO 메타데이터의 `license_id=4`([CC BY 2.0](https://creativecommons.org/licenses/by/2.0/))를 사용했습니다. 아래 원본 사진은 GIF에서 크기를 조정하고 Attention 색상을 겹쳐 표시했습니다. COCO 제공 메타데이터에는 촬영자 이름이 없어 원본 Flickr 이미지 링크를 함께 표기했습니다.
+사진은 COCO 메타데이터의 `license_id=4`(COCO 수집 당시 [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/))인 이미지를 사용했습니다. 아래 원본 사진은 GIF에서 크기를 조정하고 Attention 색상을 겹쳐 표시했습니다. COCO 메타데이터에는 촬영자 이름이 없어 Flickr 사진 페이지를 함께 표기했습니다. 강아지 사진은 Flickr에서 삭제되어 COCO 사본만 남아 있습니다.
 
-| 사진 | 원본 Flickr 이미지 | COCO 이미지 | 실제 생성 캡션 |
+| 사진 | Flickr 사진 페이지 | COCO 이미지 | 실제 생성 캡션 |
 | --- | --- | --- | --- |
-| 강아지 · COCO 17029 | [Flickr 원본](http://farm8.staticflickr.com/7304/8746020648_f1e2075b86_z.jpg) | [COCO 원본](http://images.cocodataset.org/val2017/000000017029.jpg) | `a dog jumping to catch a frisbee in a yard` |
-| 기차 · COCO 14473 | [Flickr 원본](http://farm9.staticflickr.com/8401/8607706408_e00725a54d_z.jpg) | [COCO 원본](http://images.cocodataset.org/val2017/000000014473.jpg) | `a red and black train is coming down the tracks` |
+| 강아지 · COCO 17029 | 원본 삭제됨 | [COCO 원본](http://images.cocodataset.org/val2017/000000017029.jpg) | `a dog jumping to catch a frisbee in a yard` |
+| 기차 · COCO 14473 | [nickstone333](https://www.flickr.com/photos/nickstone333/8607706408/) | [COCO 원본](http://images.cocodataset.org/val2017/000000014473.jpg) | `a red and black train is coming down the tracks` |
 
 캡션 주석의 출처는 COCO Consortium이며 [CC BY 4.0](https://cocodataset.org/#termsofuse)입니다.
